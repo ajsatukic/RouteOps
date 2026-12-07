@@ -1,0 +1,440 @@
+{
+  "instance": "large",
+  "algorithm": "tabu_search",
+  "seed": 42,
+  "candidate_evaluations": 5000,
+  "initial_cost_bam": 17757.52826,
+  "total_cost_bam": 14422.97177,
+  "routes": [
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_038",
+        "bingo_036",
+        "bingo_050"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 835.4233333333333,
+      "load_kg": 5000,
+      "distance_km": 266.91730000000007,
+      "cost_bam": 523.7594100000001,
+      "vehicle_id": "vehicle_001"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_030",
+        "bingo_006",
+        "bingo_003",
+        "bingo_010"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 629.1466666666668,
+      "load_kg": 4200,
+      "distance_km": 40.5614,
+      "cost_bam": 138.95438000000001,
+      "vehicle_id": "vehicle_002"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_040",
+        "bingo_061"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 711.0716666666666,
+      "load_kg": 1050,
+      "distance_km": 228.68940000000003,
+      "cost_bam": 314.42728000000005,
+      "vehicle_id": "vehicle_003"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_057",
+        "bingo_056",
+        "bingo_078"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1174.6816666666668,
+      "load_kg": 4600,
+      "distance_km": 741.6866000000001,
+      "cost_bam": 1330.86722,
+      "vehicle_id": "vehicle_004"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_028",
+        "bingo_027",
+        "bingo_021",
+        "bingo_023"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 589.0716666666667,
+      "load_kg": 1150,
+      "distance_km": 22.7497,
+      "cost_bam": 67.29964,
+      "vehicle_id": "vehicle_005"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_077",
+        "bingo_079",
+        "bingo_049",
+        "bingo_080"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1228.4216666666666,
+      "load_kg": 4900,
+      "distance_km": 721.1943,
+      "cost_bam": 1296.0303099999999,
+      "vehicle_id": "vehicle_006"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_033",
+        "bingo_062",
+        "bingo_060",
+        "bingo_087"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 945.5699999999999,
+      "load_kg": 1100,
+      "distance_km": 332.1061,
+      "cost_bam": 438.52732000000003,
+      "vehicle_id": "vehicle_007"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_046",
+        "bingo_059",
+        "bingo_039",
+        "bingo_041"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 848.1633333333333,
+      "load_kg": 5850,
+      "distance_km": 286.30930000000006,
+      "cost_bam": 556.7258100000001,
+      "vehicle_id": "vehicle_008"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_047",
+        "bingo_045",
+        "bingo_043",
+        "bingo_058",
+        "bingo_051"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1100.1633333333332,
+      "load_kg": 6100,
+      "distance_km": 465.8999,
+      "cost_bam": 862.02983,
+      "vehicle_id": "vehicle_009"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_029",
+        "bingo_022",
+        "bingo_065",
+        "bingo_048"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1033.0366666666666,
+      "load_kg": 5750,
+      "distance_km": 361.8578,
+      "cost_bam": 685.1582599999999,
+      "vehicle_id": "vehicle_010"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_008",
+        "bingo_032",
+        "bingo_017",
+        "bingo_052",
+        "bingo_053"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 809.3483333333334,
+      "load_kg": 5000,
+      "distance_km": 192.527,
+      "cost_bam": 397.29589999999996,
+      "vehicle_id": "vehicle_011"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_013",
+        "bingo_024",
+        "bingo_025",
+        "bingo_004"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 629.5483333333333,
+      "load_kg": 1150,
+      "distance_km": 39.4583,
+      "cost_bam": 87.34996000000001,
+      "vehicle_id": "vehicle_012"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_015"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 558.975,
+      "load_kg": 250,
+      "distance_km": 11.104299999999999,
+      "cost_bam": 53.32516,
+      "vehicle_id": "vehicle_013"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_020",
+        "bingo_071",
+        "bingo_075",
+        "bingo_076"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1154.0366666666666,
+      "load_kg": 5650,
+      "distance_km": 483.63309999999996,
+      "cost_bam": 892.1762699999999,
+      "vehicle_id": "vehicle_014"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_081",
+        "bingo_082",
+        "bingo_094"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1108.1133333333332,
+      "load_kg": 4600,
+      "distance_km": 638.7936000000001,
+      "cost_bam": 1155.9491200000002,
+      "vehicle_id": "vehicle_015"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_034",
+        "bingo_097",
+        "bingo_083",
+        "bingo_093"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1054.1200000000001,
+      "load_kg": 6400,
+      "distance_km": 384.40909999999997,
+      "cost_bam": 723.49547,
+      "vehicle_id": "vehicle_016"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_099",
+        "bingo_095",
+        "bingo_088",
+        "bingo_084",
+        "bingo_085"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1128.1333333333334,
+      "load_kg": 6200,
+      "distance_km": 413.3943,
+      "cost_bam": 772.77031,
+      "vehicle_id": "vehicle_017"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_002",
+        "bingo_064"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 634.5616666666666,
+      "load_kg": 3400,
+      "distance_km": 112.7861,
+      "cost_bam": 261.73636999999997,
+      "vehicle_id": "vehicle_018"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_042",
+        "bingo_066",
+        "bingo_070",
+        "bingo_069"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 870.4433333333333,
+      "load_kg": 1050,
+      "distance_km": 359.1684,
+      "cost_bam": 471.00208000000003,
+      "vehicle_id": "vehicle_019"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_037",
+        "bingo_092",
+        "bingo_096",
+        "bingo_100"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1007.1833333333332,
+      "load_kg": 6400,
+      "distance_km": 324.9682,
+      "cost_bam": 622.4459400000001,
+      "vehicle_id": "vehicle_020"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_035",
+        "bingo_019",
+        "bingo_031",
+        "bingo_016"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 690.945,
+      "load_kg": 4800,
+      "distance_km": 68.7075,
+      "cost_bam": 186.80275,
+      "vehicle_id": "vehicle_021"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_014",
+        "bingo_073"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 647.4449999999999,
+      "load_kg": 1100,
+      "distance_km": 151.64610000000002,
+      "cost_bam": 221.97532,
+      "vehicle_id": "vehicle_022"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_063",
+        "bingo_091"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 834.3383333333334,
+      "load_kg": 950,
+      "distance_km": 232.5055,
+      "cost_bam": 319.0066,
+      "vehicle_id": "vehicle_023"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_044"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 602.0433333333333,
+      "load_kg": 350,
+      "distance_km": 129.8902,
+      "cost_bam": 195.86824,
+      "vehicle_id": "vehicle_024"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_009",
+        "bingo_011",
+        "bingo_012"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 597.575,
+      "load_kg": 1250,
+      "distance_km": 23.8326,
+      "cost_bam": 68.59912,
+      "vehicle_id": "vehicle_025"
+    },
+    {
+      "vehicle_type": "van",
+      "stops": [
+        "bingo_005",
+        "bingo_026"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 578.9716666666667,
+      "load_kg": 700,
+      "distance_km": 24.932599999999997,
+      "cost_bam": 69.91911999999999,
+      "vehicle_id": "vehicle_029"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_054",
+        "bingo_086",
+        "bingo_090",
+        "bingo_089"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 904.8599999999999,
+      "load_kg": 5650,
+      "distance_km": 239.9568,
+      "cost_bam": 477.92656,
+      "vehicle_id": "vehicle_030"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_068",
+        "bingo_067",
+        "bingo_074",
+        "bingo_072"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 1053.1283333333333,
+      "load_kg": 4900,
+      "distance_km": 395.03090000000003,
+      "cost_bam": 741.55253,
+      "vehicle_id": "vehicle_031"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_007",
+        "bingo_018"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 644.71,
+      "load_kg": 3000,
+      "distance_km": 49.102,
+      "cost_bam": 153.4734,
+      "vehicle_id": "vehicle_035"
+    },
+    {
+      "vehicle_type": "truck",
+      "stops": [
+        "bingo_098",
+        "bingo_055",
+        "bingo_001"
+      ],
+      "start_minutes": 300,
+      "return_minutes": 730.6166666666667,
+      "load_kg": 4150,
+      "distance_km": 156.7777,
+      "cost_bam": 336.52209,
+      "vehicle_id": "vehicle_036"
+    }
+  ]
+}
