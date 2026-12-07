@@ -1,0 +1,292 @@
+{
+  "name": "bingo_small",
+  "road_matrix_file": "road_matrix_small.json",
+  "depot": {
+    "id": "depot",
+    "window_minutes": [
+      300,
+      1320
+    ]
+  },
+  "markets": [
+    {
+      "id": "bingo_001",
+      "name": "TC Hadžići",
+      "demand_kg": 1600,
+      "service_minutes": 30,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_002",
+      "name": "Hipermarket Grand Ilidža",
+      "demand_kg": 1800,
+      "service_minutes": 30,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_003",
+      "name": "Supermarket Hrasnica",
+      "demand_kg": 650,
+      "service_minutes": 20,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "van",
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_004",
+      "name": "Minimarket Dobrinja",
+      "demand_kg": 300,
+      "service_minutes": 10,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "van"
+      ]
+    },
+    {
+      "id": "bingo_005",
+      "name": "Minimarket Markale",
+      "demand_kg": 350,
+      "service_minutes": 10,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "van"
+      ]
+    },
+    {
+      "id": "bingo_006",
+      "name": "Hipermarket Otoka",
+      "demand_kg": 1400,
+      "service_minutes": 30,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_007",
+      "name": "Hipermarket Ilijaš",
+      "demand_kg": 1600,
+      "service_minutes": 30,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_008",
+      "name": "Maximarket Sarajevo – Alipašino",
+      "demand_kg": 850,
+      "service_minutes": 20,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "van",
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_009",
+      "name": "Maximarket Ciglane",
+      "demand_kg": 650,
+      "service_minutes": 20,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "van",
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_010",
+      "name": "Supermarket Grbavica",
+      "demand_kg": 750,
+      "service_minutes": 20,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "van",
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_011",
+      "name": "Minimarket Centar Kranjčevićeva",
+      "demand_kg": 350,
+      "service_minutes": 10,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "van"
+      ]
+    },
+    {
+      "id": "bingo_012",
+      "name": "Minimarket Buća Potok",
+      "demand_kg": 250,
+      "service_minutes": 10,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "van"
+      ]
+    },
+    {
+      "id": "bingo_013",
+      "name": "Minimarket Hrasno",
+      "demand_kg": 300,
+      "service_minutes": 10,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "van"
+      ]
+    },
+    {
+      "id": "bingo_014",
+      "name": "Minimarket Boljakov Potok",
+      "demand_kg": 350,
+      "service_minutes": 10,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "van"
+      ]
+    },
+    {
+      "id": "bingo_015",
+      "name": "Minimarket Stup 2",
+      "demand_kg": 250,
+      "service_minutes": 10,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "van"
+      ]
+    },
+    {
+      "id": "bingo_016",
+      "name": "Hipermarket Kolodvorska",
+      "demand_kg": 1600,
+      "service_minutes": 30,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_017",
+      "name": "Supermarket Tuzlanska Sarajevo",
+      "demand_kg": 850,
+      "service_minutes": 20,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "van",
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_018",
+      "name": "Hipermarket Bare",
+      "demand_kg": 1400,
+      "service_minutes": 30,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_019",
+      "name": "Hipermarket Vogošća",
+      "demand_kg": 1600,
+      "service_minutes": 30,
+      "window_minutes": [
+        540,
+        780
+      ],
+      "allowed_types": [
+        "truck"
+      ]
+    },
+    {
+      "id": "bingo_020",
+      "name": "Hipermarket BCC Sarajevo",
+      "demand_kg": 1800,
+      "service_minutes": 30,
+      "window_minutes": [
+        480,
+        660
+      ],
+      "allowed_types": [
+        "truck"
+      ]
+    }
+  ],
+  "vehicle_types": {
+    "van": {
+      "count": 5,
+      "capacity_kg": 1300,
+      "fixed_cost_bam": 40,
+      "cost_per_km_bam": 1.2
+    },
+    "truck": {
+      "count": 6,
+      "capacity_kg": 6500,
+      "fixed_cost_bam": 70,
+      "cost_per_km_bam": 1.7
+    }
+  }
+}
