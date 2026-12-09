@@ -1,0 +1,2458 @@
+{
+  "c101.txt": {
+    "simulated_annealing": {
+      "seed": 1,
+      "vehicle_count": 12,
+      "objective": 983.0702202067611,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "5",
+            "3",
+            "25",
+            "27",
+            "29",
+            "30",
+            "28",
+            "26",
+            "23"
+          ],
+          "load": 130,
+          "distance": 69.76101277143077,
+          "start_time": 0,
+          "return_time": 879.7610127714308
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "20",
+            "33",
+            "31",
+            "35",
+            "37",
+            "38",
+            "39",
+            "36",
+            "34"
+          ],
+          "load": 180,
+          "distance": 97.77047813057223,
+          "start_time": 0,
+          "return_time": 907.7704781305723
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "67",
+            "65",
+            "63",
+            "62",
+            "74",
+            "72",
+            "61",
+            "64",
+            "68",
+            "66",
+            "69"
+          ],
+          "load": 200,
+          "distance": 59.403108723710105,
+          "start_time": 0,
+          "return_time": 1049.40310872371
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_1",
+          "stops": [
+            "43",
+            "55",
+            "54",
+            "53",
+            "56",
+            "58",
+            "60",
+            "59"
+          ],
+          "load": 170,
+          "distance": 103.36722515866941,
+          "start_time": 0,
+          "return_time": 823.3672251586695
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_1",
+          "stops": [
+            "98",
+            "96",
+            "95",
+            "94",
+            "92",
+            "93",
+            "97",
+            "100",
+            "99"
+          ],
+          "load": 190,
+          "distance": 95.94313062205805,
+          "start_time": 0,
+          "return_time": 905.9431306220581
+        },
+        {
+          "vehicle_id": "vehicle_006",
+          "vehicle_type": "type_1",
+          "stops": [
+            "90",
+            "87",
+            "86",
+            "83",
+            "82",
+            "84",
+            "85",
+            "88",
+            "89",
+            "91"
+          ],
+          "load": 170,
+          "distance": 76.06956532288787,
+          "start_time": 0,
+          "return_time": 976.069565322888
+        },
+        {
+          "vehicle_id": "vehicle_007",
+          "vehicle_type": "type_1",
+          "stops": [
+            "57",
+            "42"
+          ],
+          "load": 60,
+          "distance": 72.6979842266782,
+          "start_time": 0,
+          "return_time": 252.69798422667822
+        },
+        {
+          "vehicle_id": "vehicle_008",
+          "vehicle_type": "type_1",
+          "stops": [
+            "13",
+            "17",
+            "18",
+            "19",
+            "15",
+            "16",
+            "14",
+            "12"
+          ],
+          "load": 190,
+          "distance": 95.88470913081825,
+          "start_time": 0,
+          "return_time": 815.8847091308182
+        },
+        {
+          "vehicle_id": "vehicle_009",
+          "vehicle_type": "type_1",
+          "stops": [
+            "32",
+            "24",
+            "22",
+            "21"
+          ],
+          "load": 80,
+          "distance": 65.45412328165328,
+          "start_time": 0,
+          "return_time": 1014.1980390271856
+        },
+        {
+          "vehicle_id": "vehicle_010",
+          "vehicle_type": "type_1",
+          "stops": [
+            "81",
+            "78",
+            "76",
+            "71",
+            "70",
+            "73",
+            "77",
+            "79",
+            "80"
+          ],
+          "load": 150,
+          "distance": 127.2974804145952,
+          "start_time": 0,
+          "return_time": 937.2974804145953
+        },
+        {
+          "vehicle_id": "vehicle_011",
+          "vehicle_type": "type_1",
+          "stops": [
+            "7",
+            "8",
+            "10",
+            "11",
+            "9",
+            "6",
+            "4",
+            "2",
+            "1",
+            "75"
+          ],
+          "load": 160,
+          "distance": 57.48533159168402,
+          "start_time": 0,
+          "return_time": 1115.8113883008418
+        },
+        {
+          "vehicle_id": "vehicle_012",
+          "vehicle_type": "type_1",
+          "stops": [
+            "41",
+            "40",
+            "44",
+            "46",
+            "45",
+            "48",
+            "51",
+            "50",
+            "52",
+            "49",
+            "47"
+          ],
+          "load": 130,
+          "distance": 61.93607083200372,
+          "start_time": 0,
+          "return_time": 1207.2545291397344
+        }
+      ]
+    },
+    "tabu_search": {
+      "seed": 7,
+      "vehicle_count": 12,
+      "objective": 947.7537316964496,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "5",
+            "3",
+            "25",
+            "27",
+            "29",
+            "30",
+            "28",
+            "26",
+            "23"
+          ],
+          "load": 130,
+          "distance": 69.76101277143077,
+          "start_time": 0,
+          "return_time": 879.7610127714308
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "20",
+            "33",
+            "31",
+            "35",
+            "37",
+            "38",
+            "39",
+            "36",
+            "34"
+          ],
+          "load": 180,
+          "distance": 97.77047813057223,
+          "start_time": 0,
+          "return_time": 907.7704781305723
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "67",
+            "65",
+            "63",
+            "62",
+            "74",
+            "72",
+            "61",
+            "64",
+            "68",
+            "66",
+            "69"
+          ],
+          "load": 200,
+          "distance": 59.403108723710105,
+          "start_time": 0,
+          "return_time": 1049.40310872371
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_1",
+          "stops": [
+            "57",
+            "55",
+            "54",
+            "53",
+            "56",
+            "58",
+            "60",
+            "59"
+          ],
+          "load": 200,
+          "distance": 101.88256760196127,
+          "start_time": 0,
+          "return_time": 821.8825676019613
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_1",
+          "stops": [
+            "98",
+            "96",
+            "95",
+            "94",
+            "92",
+            "93",
+            "97",
+            "100",
+            "99"
+          ],
+          "load": 190,
+          "distance": 95.94313062205805,
+          "start_time": 0,
+          "return_time": 905.9431306220581
+        },
+        {
+          "vehicle_id": "vehicle_006",
+          "vehicle_type": "type_1",
+          "stops": [
+            "90",
+            "87",
+            "86",
+            "83",
+            "82",
+            "84",
+            "85",
+            "88",
+            "89",
+            "91"
+          ],
+          "load": 170,
+          "distance": 76.06956532288787,
+          "start_time": 0,
+          "return_time": 976.069565322888
+        },
+        {
+          "vehicle_id": "vehicle_007",
+          "vehicle_type": "type_1",
+          "stops": [
+            "43",
+            "42"
+          ],
+          "load": 30,
+          "distance": 38.866153273074815,
+          "start_time": 0,
+          "return_time": 218.86615327307481
+        },
+        {
+          "vehicle_id": "vehicle_008",
+          "vehicle_type": "type_1",
+          "stops": [
+            "13",
+            "17",
+            "18",
+            "19",
+            "15",
+            "16",
+            "14",
+            "12"
+          ],
+          "load": 190,
+          "distance": 95.88470913081825,
+          "start_time": 0,
+          "return_time": 815.8847091308182
+        },
+        {
+          "vehicle_id": "vehicle_009",
+          "vehicle_type": "type_1",
+          "stops": [
+            "32",
+            "24",
+            "22",
+            "21"
+          ],
+          "load": 80,
+          "distance": 65.45412328165328,
+          "start_time": 0,
+          "return_time": 1014.1980390271856
+        },
+        {
+          "vehicle_id": "vehicle_010",
+          "vehicle_type": "type_1",
+          "stops": [
+            "81",
+            "78",
+            "76",
+            "71",
+            "70",
+            "73",
+            "77",
+            "79",
+            "80"
+          ],
+          "load": 150,
+          "distance": 127.2974804145952,
+          "start_time": 0,
+          "return_time": 937.2974804145953
+        },
+        {
+          "vehicle_id": "vehicle_011",
+          "vehicle_type": "type_1",
+          "stops": [
+            "7",
+            "8",
+            "10",
+            "11",
+            "9",
+            "6",
+            "4",
+            "2",
+            "1",
+            "75"
+          ],
+          "load": 160,
+          "distance": 57.48533159168402,
+          "start_time": 0,
+          "return_time": 1115.8113883008418
+        },
+        {
+          "vehicle_id": "vehicle_012",
+          "vehicle_type": "type_1",
+          "stops": [
+            "41",
+            "40",
+            "44",
+            "46",
+            "45",
+            "48",
+            "51",
+            "50",
+            "52",
+            "49",
+            "47"
+          ],
+          "load": 130,
+          "distance": 61.93607083200372,
+          "start_time": 0,
+          "return_time": 1207.2545291397344
+        }
+      ]
+    }
+  },
+  "c201.txt": {
+    "simulated_annealing": {
+      "seed": 8,
+      "vehicle_count": 3,
+      "objective": 641.399176265824,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "5",
+            "93",
+            "75",
+            "2",
+            "1",
+            "99",
+            "100",
+            "97",
+            "92",
+            "94",
+            "95",
+            "98",
+            "7",
+            "3",
+            "4",
+            "89",
+            "91",
+            "88",
+            "84",
+            "86",
+            "83",
+            "82",
+            "85",
+            "76",
+            "71",
+            "70",
+            "73",
+            "80",
+            "79",
+            "81",
+            "78",
+            "77",
+            "96",
+            "87"
+          ],
+          "load": 610,
+          "distance": 243.57738038680333,
+          "start_time": 0,
+          "return_time": 3313.4446344363814
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "63",
+            "67",
+            "62",
+            "74",
+            "72",
+            "61",
+            "64",
+            "66",
+            "69",
+            "68",
+            "65",
+            "49",
+            "55",
+            "54",
+            "53",
+            "56",
+            "58",
+            "60",
+            "59",
+            "57",
+            "40",
+            "44",
+            "46",
+            "45",
+            "51",
+            "50",
+            "52",
+            "47",
+            "43",
+            "42",
+            "41",
+            "48",
+            "90"
+          ],
+          "load": 570,
+          "distance": 198.96176553472387,
+          "start_time": 0,
+          "return_time": 3229.6155281280885
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "22",
+            "20",
+            "24",
+            "27",
+            "30",
+            "29",
+            "6",
+            "32",
+            "33",
+            "31",
+            "35",
+            "37",
+            "38",
+            "39",
+            "36",
+            "34",
+            "28",
+            "26",
+            "23",
+            "18",
+            "19",
+            "16",
+            "14",
+            "12",
+            "15",
+            "17",
+            "13",
+            "25",
+            "9",
+            "11",
+            "10",
+            "8",
+            "21"
+          ],
+          "load": 630,
+          "distance": 198.8600303442969,
+          "start_time": 0,
+          "return_time": 3178.694505283701
+        }
+      ]
+    },
+    "tabu_search": {
+      "seed": 1,
+      "vehicle_count": 3,
+      "objective": 704.2527909410792,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "20",
+            "93",
+            "75",
+            "2",
+            "1",
+            "99",
+            "100",
+            "97",
+            "92",
+            "94",
+            "95",
+            "98",
+            "7",
+            "3",
+            "4",
+            "89",
+            "91",
+            "88",
+            "84",
+            "86",
+            "83",
+            "82",
+            "85",
+            "76",
+            "71",
+            "70",
+            "73",
+            "80",
+            "79",
+            "81",
+            "78",
+            "77",
+            "96",
+            "87"
+          ],
+          "load": 610,
+          "distance": 245.8668395382377,
+          "start_time": 0,
+          "return_time": 3305.8668395382374
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "22",
+            "67",
+            "62",
+            "74",
+            "72",
+            "61",
+            "64",
+            "66",
+            "69",
+            "68",
+            "65",
+            "49",
+            "55",
+            "54",
+            "53",
+            "56",
+            "58",
+            "60",
+            "59",
+            "57",
+            "40",
+            "44",
+            "46",
+            "45",
+            "51",
+            "50",
+            "52",
+            "47",
+            "43",
+            "42",
+            "41",
+            "48",
+            "90"
+          ],
+          "load": 540,
+          "distance": 216.45736002583362,
+          "start_time": 0,
+          "return_time": 3229.6155281280885
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "63",
+            "5",
+            "24",
+            "27",
+            "30",
+            "29",
+            "6",
+            "32",
+            "33",
+            "31",
+            "35",
+            "37",
+            "38",
+            "39",
+            "36",
+            "34",
+            "28",
+            "26",
+            "23",
+            "18",
+            "19",
+            "16",
+            "14",
+            "12",
+            "15",
+            "17",
+            "13",
+            "25",
+            "9",
+            "11",
+            "10",
+            "8",
+            "21"
+          ],
+          "load": 660,
+          "distance": 241.9285913770079,
+          "start_time": 0,
+          "return_time": 3222.786455753277
+        }
+      ]
+    }
+  },
+  "r101.txt": {
+    "simulated_annealing": {
+      "seed": 1,
+      "vehicle_count": 22,
+      "objective": 1983.3074974572166,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "92",
+            "42",
+            "15",
+            "40"
+          ],
+          "load": 24,
+          "distance": 71.34337945782553,
+          "start_time": 0,
+          "return_time": 114.54101966249684
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "59",
+            "5",
+            "82",
+            "7",
+            "35",
+            "77"
+          ],
+          "load": 97,
+          "distance": 138.52572478157288,
+          "start_time": 0,
+          "return_time": 208.6977156035922
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "14",
+            "98",
+            "44",
+            "86",
+            "97"
+          ],
+          "load": 95,
+          "distance": 100.83057862859874,
+          "start_time": 0,
+          "return_time": 160.20465053408526
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_1",
+          "stops": [
+            "45",
+            "83",
+            "16",
+            "85",
+            "37",
+            "93"
+          ],
+          "load": 117,
+          "distance": 90.19855038075055,
+          "start_time": 0,
+          "return_time": 218.2484567313166
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_1",
+          "stops": [
+            "63",
+            "62",
+            "11",
+            "49",
+            "60",
+            "89"
+          ],
+          "load": 89,
+          "distance": 122.50085336426092,
+          "start_time": 0,
+          "return_time": 200.0553851381374
+        },
+        {
+          "vehicle_id": "vehicle_006",
+          "vehicle_type": "type_1",
+          "stops": [
+            "72",
+            "2",
+            "99",
+            "94"
+          ],
+          "load": 68,
+          "distance": 70.13101242666295,
+          "start_time": 0,
+          "return_time": 122.65880737241872
+        },
+        {
+          "vehicle_id": "vehicle_007",
+          "vehicle_type": "type_1",
+          "stops": [
+            "33",
+            "29",
+            "79",
+            "3",
+            "54",
+            "24",
+            "80"
+          ],
+          "load": 83,
+          "distance": 108.88908434997424,
+          "start_time": 0,
+          "return_time": 213.095023109729
+        },
+        {
+          "vehicle_id": "vehicle_008",
+          "vehicle_type": "type_1",
+          "stops": [
+            "27",
+            "31",
+            "88",
+            "66",
+            "1"
+          ],
+          "load": 87,
+          "distance": 94.32370113854326,
+          "start_time": 0,
+          "return_time": 187.52976749307484
+        },
+        {
+          "vehicle_id": "vehicle_009",
+          "vehicle_type": "type_1",
+          "stops": [
+            "95",
+            "75",
+            "41",
+            "55",
+            "4",
+            "25"
+          ],
+          "load": 70,
+          "distance": 128.70879559623197,
+          "start_time": 0,
+          "return_time": 218.08502340781436
+        },
+        {
+          "vehicle_id": "vehicle_010",
+          "vehicle_type": "type_1",
+          "stops": [
+            "28",
+            "69",
+            "87",
+            "13"
+          ],
+          "load": 71,
+          "distance": 65.91978761276317,
+          "start_time": 0,
+          "return_time": 180.18033988749895
+        },
+        {
+          "vehicle_id": "vehicle_011",
+          "vehicle_type": "type_1",
+          "stops": [
+            "36",
+            "47",
+            "19",
+            "8",
+            "46",
+            "17"
+          ],
+          "load": 61,
+          "distance": 132.48996990930715,
+          "start_time": 0,
+          "return_time": 197.4138126514911
+        },
+        {
+          "vehicle_id": "vehicle_012",
+          "vehicle_type": "type_1",
+          "stops": [
+            "39",
+            "21",
+            "73",
+            "22",
+            "26"
+          ],
+          "load": 86,
+          "distance": 92.38426086245886,
+          "start_time": 0,
+          "return_time": 153.18033988749895
+        },
+        {
+          "vehicle_id": "vehicle_013",
+          "vehicle_type": "type_1",
+          "stops": [
+            "65",
+            "71",
+            "81",
+            "50"
+          ],
+          "load": 74,
+          "distance": 101.96842525720946,
+          "start_time": 0,
+          "return_time": 150.97056274847714
+        },
+        {
+          "vehicle_id": "vehicle_014",
+          "vehicle_type": "type_1",
+          "stops": [
+            "52",
+            "18",
+            "84",
+            "96"
+          ],
+          "load": 39,
+          "distance": 58.6264410993999,
+          "start_time": 0,
+          "return_time": 160.26433752247374
+        },
+        {
+          "vehicle_id": "vehicle_015",
+          "vehicle_type": "type_1",
+          "stops": [
+            "12",
+            "76",
+            "78",
+            "34",
+            "68"
+          ],
+          "load": 85,
+          "distance": 82.42668524079656,
+          "start_time": 0,
+          "return_time": 180.42668524079653
+        },
+        {
+          "vehicle_id": "vehicle_016",
+          "vehicle_type": "type_1",
+          "stops": [
+            "23",
+            "67",
+            "56",
+            "74"
+          ],
+          "load": 68,
+          "distance": 95.37580416150158,
+          "start_time": 0,
+          "return_time": 183.5967477524977
+        },
+        {
+          "vehicle_id": "vehicle_017",
+          "vehicle_type": "type_1",
+          "stops": [
+            "30",
+            "51",
+            "9",
+            "20",
+            "32",
+            "70"
+          ],
+          "load": 84,
+          "distance": 97.23783639505642,
+          "start_time": 0,
+          "return_time": 213.095023109729
+        },
+        {
+          "vehicle_id": "vehicle_018",
+          "vehicle_type": "type_1",
+          "stops": [
+            "64",
+            "90",
+            "10",
+            "48"
+          ],
+          "load": 64,
+          "distance": 119.04901525140234,
+          "start_time": 0,
+          "return_time": 202.8028775489157
+        },
+        {
+          "vehicle_id": "vehicle_019",
+          "vehicle_type": "type_1",
+          "stops": [
+            "61",
+            "6"
+          ],
+          "load": 16,
+          "distance": 50.993258518739225,
+          "start_time": 0,
+          "return_time": 121.4981609507753
+        },
+        {
+          "vehicle_id": "vehicle_020",
+          "vehicle_type": "type_1",
+          "stops": [
+            "38",
+            "43",
+            "91",
+            "100"
+          ],
+          "load": 41,
+          "distance": 105.629629187977,
+          "start_time": 0,
+          "return_time": 219.0416305603426
+        },
+        {
+          "vehicle_id": "vehicle_021",
+          "vehicle_type": "type_1",
+          "stops": [
+            "53"
+          ],
+          "load": 14,
+          "distance": 8.94427190999916,
+          "start_time": 0,
+          "return_time": 109.47213595499959
+        },
+        {
+          "vehicle_id": "vehicle_022",
+          "vehicle_type": "type_1",
+          "stops": [
+            "57",
+            "58"
+          ],
+          "load": 25,
+          "distance": 46.810431926184854,
+          "start_time": 0,
+          "return_time": 219.0553851381374
+        }
+      ]
+    },
+    "tabu_search": {
+      "seed": 1,
+      "vehicle_count": 22,
+      "objective": 1983.3074974572166,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "92",
+            "42",
+            "15",
+            "40"
+          ],
+          "load": 24,
+          "distance": 71.34337945782553,
+          "start_time": 0,
+          "return_time": 114.54101966249684
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "59",
+            "5",
+            "82",
+            "7",
+            "35",
+            "77"
+          ],
+          "load": 97,
+          "distance": 138.52572478157288,
+          "start_time": 0,
+          "return_time": 208.6977156035922
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "14",
+            "98",
+            "44",
+            "86",
+            "97"
+          ],
+          "load": 95,
+          "distance": 100.83057862859874,
+          "start_time": 0,
+          "return_time": 160.20465053408526
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_1",
+          "stops": [
+            "45",
+            "83",
+            "16",
+            "85",
+            "37",
+            "93"
+          ],
+          "load": 117,
+          "distance": 90.19855038075055,
+          "start_time": 0,
+          "return_time": 218.2484567313166
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_1",
+          "stops": [
+            "63",
+            "62",
+            "11",
+            "49",
+            "60",
+            "89"
+          ],
+          "load": 89,
+          "distance": 122.50085336426092,
+          "start_time": 0,
+          "return_time": 200.0553851381374
+        },
+        {
+          "vehicle_id": "vehicle_006",
+          "vehicle_type": "type_1",
+          "stops": [
+            "72",
+            "2",
+            "99",
+            "94"
+          ],
+          "load": 68,
+          "distance": 70.13101242666295,
+          "start_time": 0,
+          "return_time": 122.65880737241872
+        },
+        {
+          "vehicle_id": "vehicle_007",
+          "vehicle_type": "type_1",
+          "stops": [
+            "33",
+            "29",
+            "79",
+            "3",
+            "54",
+            "24",
+            "80"
+          ],
+          "load": 83,
+          "distance": 108.88908434997424,
+          "start_time": 0,
+          "return_time": 213.095023109729
+        },
+        {
+          "vehicle_id": "vehicle_008",
+          "vehicle_type": "type_1",
+          "stops": [
+            "27",
+            "31",
+            "88",
+            "66",
+            "1"
+          ],
+          "load": 87,
+          "distance": 94.32370113854326,
+          "start_time": 0,
+          "return_time": 187.52976749307484
+        },
+        {
+          "vehicle_id": "vehicle_009",
+          "vehicle_type": "type_1",
+          "stops": [
+            "95",
+            "75",
+            "41",
+            "55",
+            "4",
+            "25"
+          ],
+          "load": 70,
+          "distance": 128.70879559623197,
+          "start_time": 0,
+          "return_time": 218.08502340781436
+        },
+        {
+          "vehicle_id": "vehicle_010",
+          "vehicle_type": "type_1",
+          "stops": [
+            "28",
+            "69",
+            "87",
+            "13"
+          ],
+          "load": 71,
+          "distance": 65.91978761276317,
+          "start_time": 0,
+          "return_time": 180.18033988749895
+        },
+        {
+          "vehicle_id": "vehicle_011",
+          "vehicle_type": "type_1",
+          "stops": [
+            "36",
+            "47",
+            "19",
+            "8",
+            "46",
+            "17"
+          ],
+          "load": 61,
+          "distance": 132.48996990930715,
+          "start_time": 0,
+          "return_time": 197.4138126514911
+        },
+        {
+          "vehicle_id": "vehicle_012",
+          "vehicle_type": "type_1",
+          "stops": [
+            "39",
+            "21",
+            "73",
+            "22",
+            "26"
+          ],
+          "load": 86,
+          "distance": 92.38426086245886,
+          "start_time": 0,
+          "return_time": 153.18033988749895
+        },
+        {
+          "vehicle_id": "vehicle_013",
+          "vehicle_type": "type_1",
+          "stops": [
+            "65",
+            "71",
+            "81",
+            "50"
+          ],
+          "load": 74,
+          "distance": 101.96842525720946,
+          "start_time": 0,
+          "return_time": 150.97056274847714
+        },
+        {
+          "vehicle_id": "vehicle_014",
+          "vehicle_type": "type_1",
+          "stops": [
+            "52",
+            "18",
+            "84",
+            "96"
+          ],
+          "load": 39,
+          "distance": 58.6264410993999,
+          "start_time": 0,
+          "return_time": 160.26433752247374
+        },
+        {
+          "vehicle_id": "vehicle_015",
+          "vehicle_type": "type_1",
+          "stops": [
+            "12",
+            "76",
+            "78",
+            "34",
+            "68"
+          ],
+          "load": 85,
+          "distance": 82.42668524079656,
+          "start_time": 0,
+          "return_time": 180.42668524079653
+        },
+        {
+          "vehicle_id": "vehicle_016",
+          "vehicle_type": "type_1",
+          "stops": [
+            "23",
+            "67",
+            "56",
+            "74"
+          ],
+          "load": 68,
+          "distance": 95.37580416150158,
+          "start_time": 0,
+          "return_time": 183.5967477524977
+        },
+        {
+          "vehicle_id": "vehicle_017",
+          "vehicle_type": "type_1",
+          "stops": [
+            "30",
+            "51",
+            "9",
+            "20",
+            "32",
+            "70"
+          ],
+          "load": 84,
+          "distance": 97.23783639505642,
+          "start_time": 0,
+          "return_time": 213.095023109729
+        },
+        {
+          "vehicle_id": "vehicle_018",
+          "vehicle_type": "type_1",
+          "stops": [
+            "64",
+            "90",
+            "10",
+            "48"
+          ],
+          "load": 64,
+          "distance": 119.04901525140234,
+          "start_time": 0,
+          "return_time": 202.8028775489157
+        },
+        {
+          "vehicle_id": "vehicle_019",
+          "vehicle_type": "type_1",
+          "stops": [
+            "61",
+            "6"
+          ],
+          "load": 16,
+          "distance": 50.993258518739225,
+          "start_time": 0,
+          "return_time": 121.4981609507753
+        },
+        {
+          "vehicle_id": "vehicle_020",
+          "vehicle_type": "type_1",
+          "stops": [
+            "38",
+            "43",
+            "91",
+            "100"
+          ],
+          "load": 41,
+          "distance": 105.629629187977,
+          "start_time": 0,
+          "return_time": 219.0416305603426
+        },
+        {
+          "vehicle_id": "vehicle_021",
+          "vehicle_type": "type_1",
+          "stops": [
+            "53"
+          ],
+          "load": 14,
+          "distance": 8.94427190999916,
+          "start_time": 0,
+          "return_time": 109.47213595499959
+        },
+        {
+          "vehicle_id": "vehicle_022",
+          "vehicle_type": "type_1",
+          "stops": [
+            "57",
+            "58"
+          ],
+          "load": 25,
+          "distance": 46.810431926184854,
+          "start_time": 0,
+          "return_time": 219.0553851381374
+        }
+      ]
+    }
+  },
+  "rc201.txt": {
+    "simulated_annealing": {
+      "seed": 7,
+      "vehicle_count": 5,
+      "objective": 2379.497337060227,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "42",
+            "92",
+            "65",
+            "14",
+            "47",
+            "15",
+            "11",
+            "12",
+            "82",
+            "16",
+            "75",
+            "73",
+            "79",
+            "53",
+            "90",
+            "94",
+            "32",
+            "96",
+            "93",
+            "91",
+            "80"
+          ],
+          "load": 319,
+          "distance": 453.93250485847955,
+          "start_time": 0,
+          "return_time": 866.6214372648118
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "63",
+            "45",
+            "39",
+            "27",
+            "28",
+            "31",
+            "29",
+            "30",
+            "71",
+            "67",
+            "85",
+            "18",
+            "22",
+            "97",
+            "10",
+            "60",
+            "13",
+            "74",
+            "24",
+            "89"
+          ],
+          "load": 316,
+          "distance": 564.835420322679,
+          "start_time": 0,
+          "return_time": 893.974859517502
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "36",
+            "72",
+            "59",
+            "52",
+            "83",
+            "64",
+            "62",
+            "21",
+            "23",
+            "19",
+            "76",
+            "51",
+            "99",
+            "87",
+            "86",
+            "84",
+            "50",
+            "26",
+            "34",
+            "37",
+            "43",
+            "54",
+            "35",
+            "70",
+            "100"
+          ],
+          "load": 490,
+          "distance": 586.7914980290656,
+          "start_time": 0,
+          "return_time": 853.7075200166709
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_1",
+          "stops": [
+            "33",
+            "95",
+            "5",
+            "2",
+            "98",
+            "69",
+            "88",
+            "44",
+            "61",
+            "38",
+            "40",
+            "41",
+            "81",
+            "6",
+            "46",
+            "3",
+            "4",
+            "1",
+            "55",
+            "68"
+          ],
+          "load": 367,
+          "distance": 411.7533028705875,
+          "start_time": 0,
+          "return_time": 748.495097567964
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_1",
+          "stops": [
+            "8",
+            "7",
+            "78",
+            "9",
+            "57",
+            "49",
+            "20",
+            "56",
+            "66",
+            "48",
+            "77",
+            "17",
+            "58",
+            "25"
+          ],
+          "load": 232,
+          "distance": 362.18461097941525,
+          "start_time": 0,
+          "return_time": 955.8565989233464
+        }
+      ]
+    },
+    "tabu_search": {
+      "seed": 7,
+      "vehicle_count": 5,
+      "objective": 2429.3539326119158,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "42",
+            "92",
+            "65",
+            "14",
+            "47",
+            "15",
+            "11",
+            "12",
+            "16",
+            "75",
+            "73",
+            "79",
+            "53",
+            "90",
+            "94",
+            "32",
+            "96",
+            "93",
+            "91",
+            "80"
+          ],
+          "load": 310,
+          "distance": 417.09535740158105,
+          "start_time": 0,
+          "return_time": 866.6214372648118
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "63",
+            "45",
+            "39",
+            "27",
+            "28",
+            "31",
+            "29",
+            "30",
+            "71",
+            "67",
+            "85",
+            "18",
+            "9",
+            "97",
+            "10",
+            "60",
+            "13",
+            "74",
+            "24",
+            "89"
+          ],
+          "load": 296,
+          "distance": 581.3111995443716,
+          "start_time": 0,
+          "return_time": 893.974859517502
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "36",
+            "72",
+            "59",
+            "52",
+            "83",
+            "64",
+            "62",
+            "21",
+            "23",
+            "19",
+            "76",
+            "51",
+            "99",
+            "87",
+            "86",
+            "84",
+            "50",
+            "26",
+            "34",
+            "37",
+            "43",
+            "54",
+            "35",
+            "70",
+            "100"
+          ],
+          "load": 490,
+          "distance": 586.7914980290656,
+          "start_time": 0,
+          "return_time": 853.7075200166709
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_1",
+          "stops": [
+            "33",
+            "95",
+            "5",
+            "2",
+            "98",
+            "69",
+            "88",
+            "44",
+            "61",
+            "38",
+            "40",
+            "41",
+            "81",
+            "6",
+            "46",
+            "3",
+            "4",
+            "1",
+            "55",
+            "68"
+          ],
+          "load": 367,
+          "distance": 411.7533028705875,
+          "start_time": 0,
+          "return_time": 748.495097567964
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_1",
+          "stops": [
+            "82",
+            "7",
+            "78",
+            "8",
+            "22",
+            "57",
+            "49",
+            "20",
+            "56",
+            "66",
+            "48",
+            "77",
+            "17",
+            "58",
+            "25"
+          ],
+          "load": 261,
+          "distance": 432.4025747663102,
+          "start_time": 0,
+          "return_time": 955.8565989233464
+        }
+      ]
+    }
+  },
+  "C101.100A.txt": {
+    "simulated_annealing": {
+      "seed": 1,
+      "vehicle_count": 11,
+      "objective": 9183.2358,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_2",
+          "stops": [
+            "32",
+            "33",
+            "31",
+            "35",
+            "37",
+            "38",
+            "39",
+            "36",
+            "34"
+          ],
+          "load": 200.0,
+          "distance": 97.2273,
+          "start_time": 0.0,
+          "return_time": 907.2272999999999
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_2",
+          "stops": [
+            "57",
+            "55",
+            "54",
+            "53",
+            "56",
+            "58",
+            "60",
+            "59"
+          ],
+          "load": 200.0,
+          "distance": 101.88260000000001,
+          "start_time": 0.0,
+          "return_time": 821.8825999999999
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_2",
+          "stops": [
+            "67",
+            "65",
+            "63",
+            "62",
+            "74",
+            "72",
+            "61",
+            "64",
+            "68",
+            "66",
+            "69"
+          ],
+          "load": 200.0,
+          "distance": 59.4032,
+          "start_time": 0.0,
+          "return_time": 1049.4032000000002
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_2",
+          "stops": [
+            "13",
+            "17",
+            "18",
+            "19",
+            "15",
+            "16",
+            "14",
+            "12"
+          ],
+          "load": 190.0,
+          "distance": 95.8847,
+          "start_time": 0.0,
+          "return_time": 815.8847
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_2",
+          "stops": [
+            "98",
+            "96",
+            "95",
+            "94",
+            "92",
+            "93",
+            "97",
+            "100",
+            "99"
+          ],
+          "load": 190.0,
+          "distance": 95.94319999999999,
+          "start_time": 0.0,
+          "return_time": 905.9431999999999
+        },
+        {
+          "vehicle_id": "vehicle_006",
+          "vehicle_type": "type_2",
+          "stops": [
+            "5",
+            "3",
+            "7",
+            "8",
+            "10",
+            "11",
+            "9",
+            "6",
+            "4",
+            "2",
+            "1",
+            "75"
+          ],
+          "load": 180.0,
+          "distance": 59.618199999999995,
+          "start_time": 0.0,
+          "return_time": 1139.6182
+        },
+        {
+          "vehicle_id": "vehicle_007",
+          "vehicle_type": "type_2",
+          "stops": [
+            "20",
+            "24",
+            "25",
+            "27",
+            "29",
+            "30",
+            "28",
+            "26",
+            "23",
+            "22",
+            "21"
+          ],
+          "load": 170.0,
+          "distance": 50.803599999999996,
+          "start_time": 0.0,
+          "return_time": 1040.8036
+        },
+        {
+          "vehicle_id": "vehicle_008",
+          "vehicle_type": "type_2",
+          "stops": [
+            "43",
+            "42",
+            "41",
+            "40",
+            "44",
+            "46",
+            "45",
+            "48",
+            "51",
+            "50",
+            "52",
+            "49",
+            "47"
+          ],
+          "load": 160.0,
+          "distance": 64.8075,
+          "start_time": 0.0,
+          "return_time": 1234.8075000000001
+        },
+        {
+          "vehicle_id": "vehicle_009",
+          "vehicle_type": "type_2",
+          "stops": [
+            "81",
+            "78",
+            "76",
+            "71",
+            "70",
+            "73",
+            "77",
+            "79",
+            "80"
+          ],
+          "load": 150.0,
+          "distance": 127.2976,
+          "start_time": 0.0,
+          "return_time": 937.2976000000001
+        },
+        {
+          "vehicle_id": "vehicle_010",
+          "vehicle_type": "type_2",
+          "stops": [
+            "87",
+            "86",
+            "83",
+            "82",
+            "84",
+            "85"
+          ],
+          "load": 110.0,
+          "distance": 73.8866,
+          "start_time": 0.0,
+          "return_time": 677.3915
+        },
+        {
+          "vehicle_id": "vehicle_011",
+          "vehicle_type": "type_1",
+          "stops": [
+            "90",
+            "88",
+            "89",
+            "91"
+          ],
+          "load": 60.0,
+          "distance": 56.481300000000005,
+          "start_time": 0.0,
+          "return_time": 948.3607
+        }
+      ]
+    },
+    "tabu_search": {
+      "seed": 1,
+      "vehicle_count": 11,
+      "objective": 9183.2358,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_2",
+          "stops": [
+            "32",
+            "33",
+            "31",
+            "35",
+            "37",
+            "38",
+            "39",
+            "36",
+            "34"
+          ],
+          "load": 200.0,
+          "distance": 97.2273,
+          "start_time": 0.0,
+          "return_time": 907.2272999999999
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_2",
+          "stops": [
+            "57",
+            "55",
+            "54",
+            "53",
+            "56",
+            "58",
+            "60",
+            "59"
+          ],
+          "load": 200.0,
+          "distance": 101.88260000000001,
+          "start_time": 0.0,
+          "return_time": 821.8825999999999
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_2",
+          "stops": [
+            "67",
+            "65",
+            "63",
+            "62",
+            "74",
+            "72",
+            "61",
+            "64",
+            "68",
+            "66",
+            "69"
+          ],
+          "load": 200.0,
+          "distance": 59.4032,
+          "start_time": 0.0,
+          "return_time": 1049.4032000000002
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_2",
+          "stops": [
+            "13",
+            "17",
+            "18",
+            "19",
+            "15",
+            "16",
+            "14",
+            "12"
+          ],
+          "load": 190.0,
+          "distance": 95.8847,
+          "start_time": 0.0,
+          "return_time": 815.8847
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_2",
+          "stops": [
+            "98",
+            "96",
+            "95",
+            "94",
+            "92",
+            "93",
+            "97",
+            "100",
+            "99"
+          ],
+          "load": 190.0,
+          "distance": 95.94319999999999,
+          "start_time": 0.0,
+          "return_time": 905.9431999999999
+        },
+        {
+          "vehicle_id": "vehicle_006",
+          "vehicle_type": "type_2",
+          "stops": [
+            "5",
+            "3",
+            "7",
+            "8",
+            "10",
+            "11",
+            "9",
+            "6",
+            "4",
+            "2",
+            "1",
+            "75"
+          ],
+          "load": 180.0,
+          "distance": 59.618199999999995,
+          "start_time": 0.0,
+          "return_time": 1139.6182
+        },
+        {
+          "vehicle_id": "vehicle_007",
+          "vehicle_type": "type_2",
+          "stops": [
+            "20",
+            "24",
+            "25",
+            "27",
+            "29",
+            "30",
+            "28",
+            "26",
+            "23",
+            "22",
+            "21"
+          ],
+          "load": 170.0,
+          "distance": 50.803599999999996,
+          "start_time": 0.0,
+          "return_time": 1040.8036
+        },
+        {
+          "vehicle_id": "vehicle_008",
+          "vehicle_type": "type_2",
+          "stops": [
+            "43",
+            "42",
+            "41",
+            "40",
+            "44",
+            "46",
+            "45",
+            "48",
+            "51",
+            "50",
+            "52",
+            "49",
+            "47"
+          ],
+          "load": 160.0,
+          "distance": 64.8075,
+          "start_time": 0.0,
+          "return_time": 1234.8075000000001
+        },
+        {
+          "vehicle_id": "vehicle_009",
+          "vehicle_type": "type_2",
+          "stops": [
+            "81",
+            "78",
+            "76",
+            "71",
+            "70",
+            "73",
+            "77",
+            "79",
+            "80"
+          ],
+          "load": 150.0,
+          "distance": 127.2976,
+          "start_time": 0.0,
+          "return_time": 937.2976000000001
+        },
+        {
+          "vehicle_id": "vehicle_010",
+          "vehicle_type": "type_2",
+          "stops": [
+            "87",
+            "86",
+            "83",
+            "82",
+            "84",
+            "85"
+          ],
+          "load": 110.0,
+          "distance": 73.8866,
+          "start_time": 0.0,
+          "return_time": 677.3915
+        },
+        {
+          "vehicle_id": "vehicle_011",
+          "vehicle_type": "type_1",
+          "stops": [
+            "90",
+            "88",
+            "89",
+            "91"
+          ],
+          "load": 60.0,
+          "distance": 56.481300000000005,
+          "start_time": 0.0,
+          "return_time": 948.3607
+        }
+      ]
+    }
+  },
+  "C201.100A.txt": {
+    "simulated_annealing": {
+      "seed": 7,
+      "vehicle_count": 5,
+      "objective": 6923.1287,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "5",
+            "22",
+            "24",
+            "27",
+            "30",
+            "29",
+            "6",
+            "31",
+            "35",
+            "37",
+            "39",
+            "36",
+            "34",
+            "28",
+            "40",
+            "46",
+            "45",
+            "50",
+            "52",
+            "47",
+            "42",
+            "41",
+            "87"
+          ],
+          "load": 340.0,
+          "distance": 241.07670000000002,
+          "start_time": 0.0,
+          "return_time": 3211.3311
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "75",
+            "2",
+            "1",
+            "99",
+            "100",
+            "97",
+            "92",
+            "94",
+            "95",
+            "98",
+            "4",
+            "91",
+            "86",
+            "85",
+            "76",
+            "73",
+            "80",
+            "81",
+            "10"
+          ],
+          "load": 330.0,
+          "distance": 222.10599999999997,
+          "start_time": 0.0,
+          "return_time": 2958.5934
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "67",
+            "62",
+            "74",
+            "72",
+            "64",
+            "55",
+            "54",
+            "59",
+            "57",
+            "18",
+            "19",
+            "16",
+            "14",
+            "12",
+            "17",
+            "13",
+            "79",
+            "78",
+            "90"
+          ],
+          "load": 390.0,
+          "distance": 295.28479999999996,
+          "start_time": 0.0,
+          "return_time": 3229.6155
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_1",
+          "stops": [
+            "63",
+            "61",
+            "69",
+            "68",
+            "65",
+            "49",
+            "53",
+            "56",
+            "58",
+            "60",
+            "88",
+            "84",
+            "83",
+            "82",
+            "71",
+            "70",
+            "43",
+            "9",
+            "11",
+            "8",
+            "21"
+          ],
+          "load": 400.0,
+          "distance": 312.28350000000006,
+          "start_time": 0.0,
+          "return_time": 3091.8006000000005
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_2",
+          "stops": [
+            "93",
+            "20",
+            "66",
+            "32",
+            "33",
+            "38",
+            "7",
+            "3",
+            "89",
+            "26",
+            "23",
+            "44",
+            "51",
+            "15",
+            "25",
+            "48",
+            "77",
+            "96"
+          ],
+          "load": 350.0,
+          "distance": 452.37769999999995,
+          "start_time": 0.0,
+          "return_time": 3197.692
+        }
+      ]
+    },
+    "tabu_search": {
+      "seed": 2,
+      "vehicle_count": 5,
+      "objective": 7204.4015,
+      "routes": [
+        {
+          "vehicle_id": "vehicle_001",
+          "vehicle_type": "type_1",
+          "stops": [
+            "67",
+            "20",
+            "24",
+            "27",
+            "30",
+            "29",
+            "33",
+            "68",
+            "31",
+            "35",
+            "37",
+            "39",
+            "36",
+            "34",
+            "28",
+            "60",
+            "44",
+            "46",
+            "51",
+            "50",
+            "52",
+            "47",
+            "43",
+            "42",
+            "41",
+            "87",
+            "90"
+          ],
+          "load": 400.0,
+          "distance": 338.30960000000005,
+          "start_time": 0.0,
+          "return_time": 3307.4644
+        },
+        {
+          "vehicle_id": "vehicle_002",
+          "vehicle_type": "type_1",
+          "stops": [
+            "93",
+            "5",
+            "75",
+            "2",
+            "99",
+            "100",
+            "97",
+            "92",
+            "94",
+            "95",
+            "98",
+            "4",
+            "91",
+            "84",
+            "82",
+            "85",
+            "76",
+            "73",
+            "80",
+            "81",
+            "10"
+          ],
+          "load": 400.0,
+          "distance": 224.74939999999998,
+          "start_time": 0.0,
+          "return_time": 2958.5934
+        },
+        {
+          "vehicle_id": "vehicle_003",
+          "vehicle_type": "type_1",
+          "stops": [
+            "62",
+            "74",
+            "72",
+            "64",
+            "69",
+            "49",
+            "54",
+            "53",
+            "56",
+            "59",
+            "57",
+            "19",
+            "16",
+            "14",
+            "12",
+            "15",
+            "17",
+            "11"
+          ],
+          "load": 400.0,
+          "distance": 214.7396,
+          "start_time": 0.0,
+          "return_time": 2807.6469
+        },
+        {
+          "vehicle_id": "vehicle_004",
+          "vehicle_type": "type_1",
+          "stops": [
+            "63",
+            "61",
+            "66",
+            "65",
+            "7",
+            "55",
+            "58",
+            "88",
+            "86",
+            "83",
+            "40",
+            "71",
+            "70",
+            "13",
+            "9",
+            "79",
+            "78",
+            "8",
+            "21"
+          ],
+          "load": 360.0,
+          "distance": 589.9354,
+          "start_time": 0.0,
+          "return_time": 3201.3857
+        },
+        {
+          "vehicle_id": "vehicle_005",
+          "vehicle_type": "type_2",
+          "stops": [
+            "22",
+            "1",
+            "6",
+            "32",
+            "38",
+            "3",
+            "89",
+            "26",
+            "23",
+            "18",
+            "45",
+            "25",
+            "48",
+            "77",
+            "96"
+          ],
+          "load": 250.0,
+          "distance": 436.66749999999996,
+          "start_time": 0.0,
+          "return_time": 3197.692
+        }
+      ]
+    }
+  }
+}

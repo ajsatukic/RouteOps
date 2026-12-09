@@ -16,3 +16,13 @@
 - U maloj instanci raspoloživo je 5 kombija i 6 kamiona, a početni plan koristi 2 kombija i 3 kamiona. U velikoj je raspoloživo 14 kombija i 22 kamiona, a početni plan koristi 14 kombija i 17 kamiona.
 
 - Pokrenula sam simulirano kaljenje i tabu pretragu na obje Bingo instance s istim početnim planovima, seedom 42 i budžetom od 5.000 ocjena po algoritmu. Oba algoritma su smanjila trošak početnog plana i vratila dopustive rute.
+
+- Uporedila sam simulirano kaljenje i tabu pretragu na obje Bingo instance, s 10 istih seedova i 5.000 ocjena po pokretanju. Sačuvala sam pojedinačne rezultate te najbolji, prosječni i najgori trošak.
+
+- Uporedila sam oba algoritma na šest benchmark instanci s 10 seedova i 5.000 ocjena po pokretanju. Sačuvala sam rezultate svih 120 pokretanja i odstupanja od referentnih rješenja prema pravilima svake grupe.
+
+- Provela sam 120 pokretanja simuliranog kaljenja i tabu pretrage na šest benchmark instanci. Koristila sam iste seedove i isti broj ocjena za oba algoritma te sačuvala rezultate i poređenje s objavljenim referencama.
+- Napravila sam demo ekran za Bingo i benchmark instance s prikazom ruta, rasporeda, troška i dopustivosti plana. Za Bingo rute dodala sam prikaz putanje po cestama.
+- Dodala sam poređenje oba algoritma na istoj instanci, uz isti seed i isti broj ocjena, s mogućnošću pregleda oba plana na mapi.
+
+- Dodala sam kreiranje instance klikom na mapu i provjerila ga na odabranim Bingo lokacijama. Aplikacija izračunava cestovnu matricu, popunjava izostavljene podatke i prikazuje plan dostave.
