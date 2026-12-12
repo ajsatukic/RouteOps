@@ -13,7 +13,7 @@
         "bingo_003",
         "bingo_001"
       ],
-      "start_minutes": 300,
+      "start_minutes": 420,
       "return_minutes": 631.86,
       "load_kg": 4050,
       "distance_km": 42.6292,
@@ -28,7 +28,7 @@
         "bingo_005",
         "bingo_013"
       ],
-      "start_minutes": 300,
+      "start_minutes": 420,
       "return_minutes": 593.9416666666667,
       "load_kg": 1250,
       "distance_km": 25.8658,
@@ -44,7 +44,7 @@
         "bingo_019",
         "bingo_007"
       ],
-      "start_minutes": 300,
+      "start_minutes": 420,
       "return_minutes": 698.0216666666668,
       "load_kg": 6100,
       "distance_km": 54.147499999999994,
@@ -58,7 +58,7 @@
         "bingo_015",
         "bingo_014"
       ],
-      "start_minutes": 300,
+      "start_minutes": 420,
       "return_minutes": 570.9966666666667,
       "load_kg": 900,
       "distance_km": 19.0134,
@@ -74,7 +74,7 @@
         "bingo_010",
         "bingo_016"
       ],
-      "start_minutes": 300,
+      "start_minutes": 420,
       "return_minutes": 664.345,
       "load_kg": 6400,
       "distance_km": 22.7929,

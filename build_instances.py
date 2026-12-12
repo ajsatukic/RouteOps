@@ -55,7 +55,7 @@ def build_instance(name, market_count, vans, trucks):
     instance = {
         "name": f"bingo_{name}",
         "road_matrix_file": matrix_filename,
-        "depot": {"id": "depot", "window_minutes": [5 * 60, 22 * 60]},
+        "depot": {"id": "depot", "window_minutes": [7 * 60, 19 * 60 + 10]},
         "markets": markets,
         "vehicle_types": {
             "van": {

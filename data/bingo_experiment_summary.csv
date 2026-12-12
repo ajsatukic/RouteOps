@@ -1,0 +1,5 @@
+instance,algorithm,runs,candidate_evaluations_per_run,best_cost_bam,mean_cost_bam,worst_cost_bam,mean_elapsed_seconds
+small,simulated_annealing,10,5000,538.53,550.29,561.43,0.0926
+small,tabu_search,10,5000,543.67,549.14,561.67,0.0952
+large,simulated_annealing,10,5000,15197.06,15970.06,16620.09,0.3399
+large,tabu_search,10,5000,16094.16,16608.99,17466.96,0.3444
