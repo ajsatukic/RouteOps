@@ -1,0 +1,45 @@
+#toast-stack {
+  position:fixed; top:20px; right:20px; z-index:100000;
+  width:min(370px,calc(100vw - 40px));
+  display:grid; gap:10px; pointer-events:none;
+}
+#toast-stack .route-toast {
+  --tone:#3d5550; --line:#71877a; --tint:#edf2ee;
+  position:relative; overflow:hidden; pointer-events:auto;
+  display:grid; grid-template-columns:32px minmax(0,1fr) 30px;
+  align-items:center; gap:12px; padding:16px 12px 18px 16px;
+  border-left:4px solid var(--line); border-radius:15px;
+  background:#fffefa; color:#222e2d; line-height:1.5;
+  font-size:14px; font-weight:600; overflow-wrap:anywhere;
+  box-shadow:0 8px 32px #1426222b,0 1px 4px #14262219;
+  animation:toast-in .22s ease-out;
+}
+#toast-stack [data-notice="success"] {--line:#41765d;--tone:#23523d;--tint:#e5f1e7}
+#toast-stack [data-notice="warning"] {--line:#e9b94e;--tone:#80540c;--tint:#fff4d6}
+#toast-stack [data-notice="error"] {--line:#e45d43;--tone:#a33e24;--tint:#ffebe4}
+#toast-stack svg, #custom-editor #point-status svg {
+  box-sizing:border-box; width:32px; height:32px; padding:5px;
+  border-radius:50%; background:var(--tint); color:var(--tone);
+  fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round;
+}
+#toast-stack button {
+  border:0; background:transparent; color:#3d5550; box-shadow:none;
+  padding:0; width:30px; height:30px; min-height:0; border-radius:50%;
+  cursor:pointer; font:22px/1 system-ui;
+}
+#toast-stack button:hover,#toast-stack button:focus-visible {background:#edf2ee}
+.toast-time {
+  position:absolute; inset:auto 0 0; height:3px; background:var(--line);
+  transform-origin:left; animation:toast-time 4s linear forwards;
+}
+.route-toast:is(:hover,:focus-within) .toast-time {animation-play-state:paused}
+@keyframes toast-time {to {transform:scaleX(0)}}
+@keyframes toast-in {from {opacity:0;transform:translateX(24px)}}
+@media(prefers-reduced-motion:reduce){
+  #toast-stack .route-toast {animation:none}
+  .toast-time {animation-timing-function:step-end}
+}
+#top #custom-editor #point-status::before {content:none}
+#custom-editor #point-status {display:flex;align-items:center;gap:10px;--tone:#3d5550;--tint:transparent}
+#custom-editor #point-status svg {width:20px;height:20px;padding:0;flex:none}
+#top #custom-editor #point-status[data-notice="warning"] {background:#fff6dc;color:#704c0c;--tone:#704c0c}

@@ -1,0 +1,91 @@
+/* RouteOps – svi meniji, uključujući naknadno dodane markete */
+#top select {
+  box-sizing:border-box;
+  min-width:0;
+  max-width:100%;
+  background-color:#fff;
+  color:#222e2d;
+  border:1px solid #cfd8d3;
+  border-radius:10px;
+  font-family:inherit;
+  cursor:pointer;
+  accent-color:#3d5550;
+}
+#top select:disabled {cursor:default;opacity:.65}
+#top select:enabled:hover {border-color:#71877a}
+#top select:focus-visible {
+  outline:2px solid #3d5550;
+  outline-offset:2px;
+  box-shadow:0 0 0 5px #71877a24;
+}
+#top select option {color:#222e2d;background:#fffefa}
+#top select option:checked {background:#e45d43;color:#101b19}
+@supports (appearance:base-select) and selector(select::picker(select)) {
+  #top :is(#solve-form,#delivery-schedule) select, #top :is(#solve-form,#delivery-schedule) select::picker(select) {appearance:base-select}
+  #top :is(#solve-form,#delivery-schedule) select {
+    background-image:none;
+    padding-inline:12px;
+    align-items:center;
+    gap:8px;
+    text-align:left;
+    white-space:nowrap;
+  }
+  #top :is(#solve-form,#delivery-schedule) select::picker-icon {
+    content:"";
+    width:7px;
+    height:7px;
+    flex:none;
+    border:solid #3d5550;
+    border-width:0 2px 2px 0;
+    transform:translateY(-2px) rotate(45deg);
+    margin-inline: auto 3px;
+  }
+  #top :is(#solve-form,#delivery-schedule) select:open::picker-icon {transform:translateY(2px) rotate(225deg)}
+  #top :is(#solve-form,#delivery-schedule) select:open {
+    outline:none;
+    border-color:#3d5550;
+    box-shadow:0 0 0 3px #71877a33;
+  }
+  #top :is(#solve-form,#delivery-schedule) select::picker(select) {
+    box-sizing:border-box;
+    min-inline-size:anchor-size(width);
+    max-inline-size:calc(100vw - 24px);
+    max-block-size:min(340px,45vh);
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    scrollbar-width:thin;
+    scrollbar-color:#71877a #f5f2ea;
+    margin-block:5px;
+    padding:6px;
+    border:1px solid #d7dfda;
+    background:#fffefa;
+    border-radius:14px;
+    box-shadow:0 12px 30px #222e2d26,0 2px 6px #222e2d0d;
+  }
+  #top :is(#solve-form,#delivery-schedule) select option {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    border-radius:8px;
+    padding:10px 12px;
+    font-family:inherit;
+    font-size:14px;
+    font-weight:500;
+    line-height:1.4;
+    cursor:pointer;
+    white-space:normal;
+    overflow-wrap:anywhere;
+  }
+  #top :is(#solve-form,#delivery-schedule) select option::checkmark {display:none}
+  #top :is(#solve-form,#delivery-schedule) select option::after {content:"";margin-left:auto;width:14px;flex:none}
+  #top :is(#solve-form,#delivery-schedule) select option:hover {background:#edf2ed;color:#222e2d}
+  #top :is(#solve-form,#delivery-schedule) select option:checked {
+    background:#e45d43;
+    color:#101b19;
+    font-weight:600;
+    box-shadow:inset 3px 0 #3d5550;
+  }
+  #top :is(#solve-form,#delivery-schedule) select option:checked::after {content:"✓";color:#101b19;font-weight:700}
+  #top :is(#solve-form,#delivery-schedule) select option:focus-visible {outline:2px solid #3d5550;outline-offset:-2px}
+  #top :is(#solve-form,#delivery-schedule) select option:disabled {opacity:.55;cursor:default}
+}

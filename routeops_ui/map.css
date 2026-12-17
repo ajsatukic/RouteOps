@@ -1,0 +1,70 @@
+#route-map .panel-heading { flex-wrap: wrap; }
+#route-map .map-tools {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+#route-map .modes {
+    display: flex;
+    padding: 3px;
+    background: #f5f2ea;
+    border-radius: 22px;
+}
+#route-map .map-tools button {
+    display: grid;
+    place-items: center;
+    background: transparent;
+    border: 0;
+    padding: 6px 12px;
+    border-radius: 18px;
+    min-height: 33px;
+    font-size: 13px;
+}
+#route-map .map-tools [aria-pressed="true"] { background: #263e39; color: white; }
+#route-map .map-tools .map-action { padding: 6px; }
+#route-map .map-action:hover { background: #f5f2ea; }
+#route-map svg { display: block; }
+#map .leaflet-bar {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px #222e2d2b;
+}
+#map .leaflet-bar a { width: 34px; height: 34px; line-height: 34px; color: #222e2d; }
+#map .map-pin--muted { opacity: .62; }
+#map .route-marker:hover .map-pin { opacity: 1; }
+#map .leaflet-popup-content-wrapper { border-radius: 13px; }
+#map .leaflet-popup-content {
+    color: #222e2d;
+    font: 13px/1.5 system-ui, sans-serif;
+    margin: 14px 19px;
+}
+#map .stop-info { min-width: 166px; }
+#map .stop-info strong { display: block; font-size: 15px; margin: 0 8px 7px 0; }
+#map .stop-info div { display: flex; justify-content: space-between; gap: 14px; padding: 3px 0; }
+#map .stop-info span {
+    display: inline-block;
+    margin-top: 6px;
+    background: #ffe6d7;
+    padding: 2px 10px;
+    border-radius: 16px;
+    font-weight: 650;
+}
+#route-map.expanded {
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0;
+    background: #fffdf9;
+}
+#route-map.expanded #map { flex: 1; min-height: 0; }
+body:has(#route-map.expanded) { overflow: hidden; }
+#route-map .map-legend { align-items: center; }
+#map-progress { margin-left: auto; }
+@media (max-width: 580px) {
+    #route-map .map-tools { width: 100%; gap: 3px; margin: 0; }
+    #route-map .map-tools button { font-size: 12px; padding-inline: 7px; }
+}

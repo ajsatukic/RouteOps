@@ -1,0 +1,47 @@
+#top #stats {margin-top:20px}
+#top #stats .pending-value {font-size:clamp(16px,1.4vw,22px);line-height:1.25;letter-spacing:normal}
+#top.before-plan #delivery-schedule,
+#top.before-plan .map-legend span:has(.legend-line),
+#top.benchmark-preview .grid {display:none}
+#top.before-plan #fleet-list {display:grid;grid-template-columns:minmax(0,1fr);gap:14px;height:auto;flex:auto}
+#fleet-list .available-vehicle {
+  display:grid;justify-items:center;align-content:center;gap:9px;
+  background:linear-gradient(135deg,#fcfbf6,#edf2ed);border:1px solid #dce3dc;
+  border-radius:16px;padding:20px 10px;text-align:center;color:#3d5550;font-size:14px;
+}
+#fleet-list .available-vehicle strong {font-size:18px;color:#222e2d}
+#fleet-list .available-vehicle .vehicle-photo {display:block;width:clamp(100px,11vw,155px);height:auto;aspect-ratio:2/1}
+@media(prefers-reduced-motion:no-preference){
+ #top:not(.before-plan) #delivery-schedule {animation:reveal-plan .24s ease-out}
+ @keyframes reveal-plan {from {opacity:0;transform:translateY(6px)}}
+}
+#top.before-plan #fleet-list {
+  max-height:none;overflow:visible;align-content:stretch;
+  grid-template-rows:1fr 1fr auto;gap:12px;
+}
+#top.before-plan .available-vehicle {
+  grid-template-columns:auto 1fr;align-items:center;justify-items:start;
+  padding:14px 16px;gap:10px 14px;min-width:0;text-align:left;
+}
+#top.before-plan .available-vehicle .vehicle-photo {
+  width:clamp(64px,6vw,94px);height:auto;aspect-ratio:2/1;
+}
+#top.before-plan .available-vehicle dl {
+  grid-column:1/-1;width:100%;display:grid;align-items:baseline;
+  grid-template-columns:minmax(0,1fr) auto;gap:7px 10px;
+  margin:0;padding-top:10px;border-top:1px solid #dce3dc;
+  font-size:13px;line-height:1.4;overflow-wrap:anywhere;
+}
+#top.before-plan .available-vehicle dd {
+  margin:0;color:#222e2d;font-weight:650;text-align:right;font-variant-numeric:tabular-nums;
+}
+#fleet-list .fleet-total {
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  gap:6px 12px;background:#3d5550;color:#fffefa;border-radius:13px;
+  padding:14px 16px;font-size:14px;font-weight:500;
+}
+#fleet-list .fleet-total b {font-size:17px;white-space:nowrap}
+@media(min-width:900px) and (max-width:1140px){
+  #top.before-plan #fleet-list {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto}
+  #fleet-list .fleet-total {grid-column:1/-1}
+}

@@ -42,3 +42,43 @@
 - Prilikom analize rasporeda dostave primijetila sam da polazak vozila u 05:00 uzrokuje nepotrebno čekanje na pojedinim lokacijama.
 - Nakon provjere nekoliko vremenskih intervala odabrala sam radno vrijeme depoa od 07:00 do 19:10, koje omogućava opsluživanje svih 100 marketa.
 - Ponovo sam generisala početne planove i provela svih 40 eksperimenata na Bingo instancama.
+
+## 2026-12-13 — Izrada korisničkog interfejsa i povezivanje s backendom
+
+- Započela sam izradu korisničkog interfejsa aplikacije RouteOps. Za frontend sam odabrala HTML, CSS i JavaScript jer omogućavaju izradu interaktivnog interfejsa bez potrebe za dodatnim frameworkom.
+- Za povezivanje korisničkog interfejsa s postojećim Python implementacijama algoritama koristila sam FastAPI, dok za pokretanje lokalnog servera koristim Uvicorn.
+- Komunikaciju između frontenda i backenda realizovala sam pomoću JavaScript Fetch API-ja i asinhronih HTTP zahtjeva. Backend obrađuje zahtjev, pokreće odabrani algoritam i vraća rezultate u JSON formatu.
+- Omogućila sam izbor instance, algoritma, seeda i broja ocjena kandidata te prikaz ukupnog troška, broja korištenih vozila i dopustivosti rješenja.
+
+## 2026-12-14 — Interaktivna mapa i poređenje algoritama
+
+- Za prikaz geografskih lokacija i ruta koristila sam JavaScript biblioteku Leaflet i kartografsku podlogu OpenStreetMap.
+- Prvobitno sam lokacije povezivala pravim linijama prema redoslijedu posjeta. Iako su udaljenosti i vremena vožnje računati pomoću cestovnih matrica, takav prikaz nije dovoljno dobro predstavljao stvarno kretanje vozila.
+- Zbog toga sam povezala aplikaciju s OSRM servisom za dobavljanje geometrije cestovnih putanja i omogućila njihov prikaz na interaktivnoj mapi.
+- Dodala sam mogućnost poređenja simuliranog kaljenja i tabu pretrage na istoj instanci, uz isti seed i jednak broj ocjena kandidata. Rezultate je moguće pregledati pojedinačno i prikazati njihove rute na mapi.
+
+## 2026-12-15 — Kreiranje korisničkih instanci
+
+- Implementirala sam mogućnost kreiranja nove instance direktnim odabirom lokacija na mapi. Prva odabrana lokacija predstavlja distributivni centar, a naredne lokacije predstavljaju markete.
+- Omogućila sam unos radnog vremena distributivnog centra, broja vozila, kapaciteta, fiksnih troškova i troškova po kilometru.
+- Za svaki market omogućila sam unos naziva, tipa poslovnice, količine robe, trajanja istovara, vremenskog prozora i ograničenja pristupa vozilima.
+- Podatke o novoj instanci šaljem backendu putem HTTP POST zahtjeva u JSON formatu. Backend provjerava podatke, dobavlja cestovne matrice pomoću OSRM servisa, konstruiše početno rješenje i pokreće optimizaciju.
+- Implementirala sam automatsko popunjavanje izostavljenih podataka prema pravilima modela i provjerila funkcionalnost na odabranim lokacijama Bingo marketa.
+
+## 2026-12-16 — Vizuelni identitet i organizacija frontenda
+
+- Pristupila sam redizajnu korisničkog interfejsa s ciljem preglednijeg prikaza ulaznih podataka i rezultata optimizacije.
+- Razdvojila sam HTML strukturu, CSS stilove i JavaScript funkcionalnosti radi lakšeg održavanja i daljnjeg razvoja aplikacije. CSS stilove dodatno sam organizovala prema pojedinačnim komponentama interfejsa.
+- Definisala sam vizuelni identitet aplikacije koristeći paletu Atlas & Vermilion, prilagođene fotografije i lokalno pohranjene SVG ikonice iz biblioteke Heroicons.
+- Uredila sam bočnu navigaciju, zaglavlje, postavke optimizacije i statističke kartice za prikaz broja marketa, vozila, ukupne kilometraže i troška.
+- Unaprijedila sam prikaz poređenja algoritama tako da korisnik može jednostavno uočiti razliku u troškovima, kilometraži, broju vozila i dopustivosti dobijenih planova.
+
+## 2026-12-17 — Unapređenje rasporeda dostave i vremena polaska
+
+- Dovršila sam vizuelni prikaz aplikacije.
+- Prilikom analize rasporeda dostave primijetila sam da pojedina vozila dolaze do marketa znatno prije početka termina prijema robe. Na jednoj ruti čekanje je iznosilo čak 106 minuta.
+- Razmotrila sam mogućnost pomjeranja zajedničkog vremena polaska svih vozila. Međutim, analizom velike instance utvrdila sam da bi zajednički polazak u 08:00 narušio dopustivost postojećih planova sa seedom 42.
+- Zbog toga sam zadržala radno vrijeme distributivnog centra od 07:00 do 19:10 i omogućila fleksibilno vrijeme polaska svakog vozila. Nakon završetka optimizacije koristim binarnu pretragu za određivanje najkasnijeg dopustivog polaska u punim minutama, bez promjene vremena povratka.
+- Ovakav pristup odabrala sam jer vrijeme vožnje u modelu ne zavisi od doba dana. Zadržala sam originalnu funkciju cilja jer prema specifikaciji projekta vrijeme čekanja ne ulazi u ukupni trošak.
+- Uz pomoć ChatGPT-a analizirala sam 44 plana dostave sa ukupno 789 ruta. Pomjeranjem vremena polaska na 725 ruta ukupno čekanje kod marketa smanjeno je za 99,31%, uz nepromijenjenu kilometražu, troškove, redoslijed posjeta i vrijeme povratka.
+- U narednoj fazi analizirat ću efikasnost generisanja susjednih rješenja, mehanizam tabu memorije i uticaj parametara simuliranog kaljenja na kvalitet i stabilnost rezultata.

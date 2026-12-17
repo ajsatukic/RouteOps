@@ -1,0 +1,28 @@
+#route-loader {
+  box-sizing:border-box;
+  width:min(420px,92vw);
+  margin:auto;
+  border:0;
+  border-radius:24px;
+  background:#fffdf7;
+  color:#222e2d;
+  padding:28px 30px 32px;
+  text-align:center;
+  box-shadow:0 24px 80px #101b1955;
+}
+#route-loader::backdrop {
+  background:rgb(16 31 28 / 48%);
+  backdrop-filter:blur(4px);
+}
+#route-loader svg {display:block;width:100%;height:auto}
+#route-loader h2 {font:700 22px/1.25 system-ui;margin:16px 0 8px;color:#222e2d}
+#route-loader p {font:400 14px/1.55 system-ui;color:#3d5550;margin:0}
+#route-loader .delivery-truck {transform:translateX(148px);animation:route-drive 3s ease-in-out infinite}
+@keyframes route-drive {
+  0% {transform:translateX(62px);opacity:0}
+  10%,88% {opacity:1}
+  100% {transform:translateX(232px);opacity:0}
+}
+@media (prefers-reduced-motion:reduce) {
+  #route-loader .delivery-truck {animation:none}
+}

@@ -2,7 +2,7 @@ import json
 import random
 import sys
 
-from initial_routes import DATA_DIR, validate_plan
+from initial_routes import schedule_departures, DATA_DIR, validate_plan
 from simulated_annealing import calculate_cost, evaluate, load_problem, load_start, make_neighbor
 
 
@@ -63,6 +63,7 @@ def tabu_search(start, vehicle_types, problem, seed, budget):
             best_cost = selected_cost
             best_routes = selected_routes
 
+    best_routes = schedule_departures(best_routes, problem)
     errors = validate_plan(best_routes, instance, roads, markets, indexes)
     if errors:
         raise ValueError("\n".join(errors))

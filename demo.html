@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RouteOps</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="/ui/styles.css">
+    <link rel="stylesheet" href="/ui/header.css">
+    <link rel="stylesheet" href="/ui/settings.css">
+    <link rel="stylesheet" href="/ui/comparison.css">
+    <link rel="stylesheet" href="/ui/stats.css">
+    <link rel="stylesheet" href="/ui/fleet.css">
+    <link rel="stylesheet" href="/ui/map.css">
+    <link rel="stylesheet" href="/ui/schedule.css">
+    <link rel="stylesheet" href="/ui/custom.css?v=2">
+    <link rel="stylesheet" href="/ui/dropdowns.css">
+    <link rel="stylesheet" href="/ui/loading.css">
+    <link rel="stylesheet" href="/ui/notifications.css?v=toast-1">
+    <link rel="stylesheet" href="/ui/initial.css?v=fleet-3">
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">R</span><span>RouteOps</span></a>
+      <nav aria-label="Navigacija">
+        <a href="#solve-form" aria-current="location"><img src="/ui/icons/adjustments-horizontal.svg" alt="" width="22" height="22"><span>Postavke rute</span></a>
+        <a href="#route-map"><img src="/ui/icons/map.svg" alt="" width="22" height="22"><span>Mapa ruta</span></a>
+        <a href="#fleet-panel"><img src="/ui/icons/truck.svg" alt="" width="22" height="22"><span>Vozni park</span></a>
+        <a href="#delivery-schedule"><img src="/ui/icons/clipboard-document-list.svg" alt="" width="22" height="22"><span>Raspored</span></a>
+      </nav>
+      <footer class="sidebar-footer">
+        <p>Pametnija distribucija.<br>Jača BiH.</p>
+      </footer>
+    </aside>
+    <main id="top" class="before-plan">
+      <header class="page-title">
+        <h1>Planiranje ruta</h1>
+        <p>Distribucija robe širom Bosne i Hercegovine</p>
+      </header>
+      <form id="solve-form">
+        <label>Instanca<select id="instance"><option value="small">Bingo · 20 marketa</option><option value="large">Bingo · 100 marketa</option><option value="custom">Nova instanca</option></select></label>
+        <label>Algoritam<select id="algorithm"><option value="annealing">Simulirano kaljenje</option><option value="tabu">Tabu pretraga</option></select></label>
+        <label>Seed<input id="seed" type="number" value="42" required></label>
+        <label>Broj ocjena<input id="budget" type="number" value="5000" min="1" max="20000" required></label>
+        <button id="submit">Izračunaj rute</button>
+        <button id="compare">Uporedi algoritme</button>
+        <fieldset id="custom-editor" hidden disabled>
+          <legend>Nova instanca</legend><div class="setup"><section class="locations"><h3><img src="/ui/icons/map.svg" alt="">Lokacije na mapi</h3><div class="editor-actions">
+            <button type="button" id="undo-point">Ukloni zadnju tačku</button>
+            <button type="button" id="clear-points">Obriši tačke</button>
+          </div>
+          <p id="point-status" role="status"></p>
+          <div id="editor-map" aria-label="Mapa za unos depoa i marketa"></div>
+          </section><div class="parameters"><section><h3><img src="/ui/icons/clock.svg" alt="">Radno vrijeme depoa</h3><div class="fleet">
+            <label>Otvaranje<input id="depot-start" type="text" inputmode="numeric" maxlength="5" placeholder="HH:MM" value="07:00" required></label>
+            <label>Zatvaranje<input id="depot-end" type="text" inputmode="numeric" maxlength="5" placeholder="HH:MM" value="19:10" required></label>
+          </div>
+          </section><section><h3><span aria-hidden="true" class="vehicle-photo van"></span>Kombiji</h3><div class="fleet">
+            <label>Broj kombija<input id="van-count" type="number" min="0" max="100" value="3" required></label>
+            <label>Kapacitet (kg)<input id="van-capacity" type="number" min="1" value="1300" required></label>
+            <label>Fiksni trošak (KM)<input id="van-fixed" type="number" min="0" step="0.01" value="40" required></label>
+            <label>KM po kilometru<input id="van-km" type="number" min="0" step="0.01" value="1.20" required></label>
+          </div>
+          </section><section><h3><span aria-hidden="true" class="vehicle-photo truck"></span>Kamioni</h3><div class="fleet">
+            <label>Broj kamiona<input id="truck-count" type="number" min="0" max="100" value="2" required></label>
+            <label>Kapacitet (kg)<input id="truck-capacity" type="number" min="1" value="6500" required></label>
+            <label>Fiksni trošak (KM)<input id="truck-fixed" type="number" min="0" step="0.01" value="70" required></label>
+            <label>KM po kilometru<input id="truck-km" type="number" min="0" step="0.01" value="1.70" required></label>
+          </div>
+          </section></div></div><div class="markets"><h3><img src="/ui/icons/building-storefront.svg" alt="">Podaci o marketima <span id="market-count">0 / 30</span></h3><p>Prazna polja za market popunit će se prema pravilima za tip poslovnice i udaljenost od depoa.</p>
+          <div id="market-fields"></div></div>
+        </fieldset>
+      </form>
+      <section id="comparison" class="panel" hidden>
+        <div class="compare-head">
+          <div><h2>Poređenje algoritama</h2><p id="comparison-settings"></p></div>
+          <p id="plan-gap"></p>
+          <button type="button" id="close-plans" aria-label="Zatvori poređenje">×</button>
+        </div>
+        <div class="plan-grid">
+          <article>
+            <div class="card-head"><h3>Simulirano kaljenje</h3><span class="best"></span></div>
+            <p class="metric"></p>
+            <strong></strong>
+            <div class="details"><span class="vehicles"></span><span class="length"></span></div>
+            <div class="card-foot"><span class="check"></span><button type="button">Prikaži rute</button></div>
+          </article>
+          <article>
+            <div class="card-head"><h3>Tabu pretraga</h3><span class="best"></span></div>
+            <p class="metric"></p>
+            <strong></strong>
+            <div class="details"><span class="vehicles"></span><span class="length"></span></div>
+            <div class="card-foot"><span class="check"></span><button type="button">Prikaži rute</button></div>
+          </article>
+        </div>
+      </section>
+      <section id="stats" aria-label="Rezultat">
+        <div class="stat stat-markets"><img class="stat-icon" src="/ui/icons/building-storefront.svg" alt=""><span>Lokacije za dostavu</span><strong></strong></div>
+        <div class="stat stat-vehicles"><img class="stat-icon" src="/ui/icons/truck.svg" alt=""><span>Vozila</span><strong></strong></div>
+        <div class="stat stat-distance"><img class="stat-icon" src="/ui/icons/arrow-trending-up.svg" alt=""><span>Ukupna kilometraža</span><strong></strong></div>
+        <div class="stat stat-cost"><img class="stat-icon" src="/ui/icons/banknotes.svg" alt=""><span>Ukupni trošak</span><strong></strong></div>
+      </section>
+      <div class="grid">
+        <section class="panel" id="fleet-panel">
+          <div class="panel-heading"><img src="/ui/icons/truck.svg" alt="" width="21" height="21"><h2>Vozni park</h2></div>
+          <div id="fleet-list"><p class="panel-note">Vozila će se prikazati nakon izračuna.</p></div>
+        </section>
+        <section class="panel" id="route-map">
+          <div class="panel-heading"><img src="/ui/icons/map.svg" alt="" width="21" height="21"><h2>Prikaz ruta</h2>
+            <div class="map-tools">
+              <div class="modes">
+                <button id="single-route" type="button" aria-pressed="true" disabled>Odabrana ruta</button>
+                <button id="all-routes" type="button" aria-pressed="false" disabled>Sve rute</button>
+              </div>
+              <button id="center-map" type="button" class="map-action" aria-label="Centriraj mapu" title="Centriraj mapu">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg>
+              </button>
+              <button id="expand-map" type="button" class="map-action" aria-label="Preko cijelog ekrana" title="Preko cijelog ekrana" aria-expanded="false">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+              </button>
+            </div>
+          </div>
+          <div id="map" aria-label="Prikaz lokacija i ruta"></div>
+          <div class="map-legend" aria-label="Legenda mape">
+            <span><img src="/ui/icons/building-office-2.svg" alt="">Depo</span>
+            <span><img src="/ui/icons/building-storefront.svg" alt="">Market</span>
+            <span><i class="legend-line" aria-hidden="true"></i>Odabrana ruta</span>
+            <span id="map-progress"></span>
+          </div>
+        </section>
+        <section class="panel" id="delivery-schedule">
+          <div class="panel-heading"><img src="/ui/icons/clock.svg" alt="" width="21" height="21"><h2>Raspored dostave</h2></div>
+          <label>Ruta<select id="route-choice" disabled></select></label>
+          <button id="toggle-wait" type="button" aria-pressed="true">
+            <img src="/ui/icons/clock.svg" width="17" height="17" alt="">Čekanje
+          </button>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Lokacija</th><th>Dolazak</th><th>Termin prijema</th>
+                  <th class="wait">Čekanje</th><th>Početak istovara</th><th>Polazak</th>
+                </tr>
+              </thead>
+              <tbody id="schedule"></tbody>
+            </table>
+          </div>
+          <div id="route-detail" hidden>
+            <span>Polazak iz depoa <b id="departure-time"></b> → Povratak <b id="return-time"></b></span>
+            <span>Trajanje rute <b id="trip-duration"></b></span>
+            <span class="wait">Ukupno čekanje <b id="wait-total"></b></span>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div id="toast-stack" aria-label="Obavijesti"></div>
+    <dialog id="route-loader" aria-labelledby="loading-title" aria-describedby="loading-detail">
+      <svg viewBox="0 0 360 112" aria-hidden="true">
+        <path fill="#e7ede6" d="M0 88V77L61 25 88 47 135 8 217 72 270 25 360 83V88Z"/>
+        <path fill="#cbd9ce" d="M0 88V68L49 48 125 78 189 38 247 72 308 46 360 68V88Z"/>
+        <path fill="#fffdf7" d="M107 31L135 8 165 32 139 22 129 29 122 24Z"/>
+        <g stroke="#222e2d" stroke-width="3" stroke-linejoin="round" fill="#fffdf7">
+          <path d="M9 88V53L34 39 59 53V88Z"/><path fill="#3d5550" d="M20 88V62H48V88Z"/>
+          <path d="M24 69H44M24 76H44" stroke="#cedbd0" stroke-width="2"/>
+          <path d="M301 88V55H350V88Z"/><path fill="#3d5550" d="M308 88V68H320V88M327 68H343V80H327Z"/>
+          <path fill="#e45d43" d="M296 54L303 41H348L355 54Q350 66 340 56Q333 65 325 56Q318 65 311 56Q301 65 296 54Z"/>
+        </g>
+        <rect y="88" width="360" height="14" rx="7" fill="#222e2d"/>
+        <path d="M9 95H352" stroke="#f5f2ea" stroke-width="2" stroke-dasharray="11 9"/>
+        <g class="delivery-truck">
+          <rect x="0" y="54" width="40" height="28" rx="3" fill="#3d5550"/>
+          <path fill="#e45d43" d="M42 61H55L64 73V83H42Z"/>
+          <path fill="#fffdf7" d="M46 64H54L60 73H46Z"/>
+          <path stroke="#fffdf7" stroke-width="2" fill="none" d="M11 68H28M22 62L28 68 22 74"/>
+          <path stroke="#222e2d" stroke-width="4" d="M0 82H64"/>
+          <g fill="#f5f2ea" stroke="#222e2d" stroke-width="4"><circle cx="12" cy="82" r="5"/><circle cx="51" cy="82" r="5"/></g>
+        </g>
+      </svg>
+      <h2 id="loading-title"></h2>
+      <p id="loading-detail"></p>
+    </dialog>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/ui/app.js?v=fleet-3"></script>
+  </body>
+</html>

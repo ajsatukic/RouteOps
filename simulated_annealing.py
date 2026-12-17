@@ -3,7 +3,7 @@ import math
 import random
 import sys
 
-from initial_routes import DATA_DIR, check_route, read_data, validate_plan
+from initial_routes import schedule_departures, DATA_DIR, check_route, read_data, validate_plan
 
 
 def load_problem(name):
@@ -113,6 +113,7 @@ def anneal(start, vehicle_types, problem, seed, budget):
 
         temperature *= cooling
 
+    best_routes = schedule_departures(best_routes, problem)
     errors = validate_plan(best_routes, instance, roads, markets, indexes)
     if errors:
         raise ValueError("\n".join(errors))

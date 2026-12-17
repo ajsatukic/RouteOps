@@ -10,10 +10,13 @@ def read_data(filename):
         return json.load(file)
 
 
-def check_route(stops, vehicle_type, instance, roads, markets, indexes):
+def check_route(stops, vehicle_type, instance, roads, markets, indexes, start_minutes=None):
     vehicle = instance["vehicle_types"][vehicle_type]
     opening, closing = instance["depot"]["window_minutes"]
-    departure = opening
+    start = opening if start_minutes is None else start_minutes
+    if not opening <= start <= closing:
+        return None, "departure outside depot hours"
+    departure = start
     previous = 0
     load = 0
     distance_m = 0
@@ -51,7 +54,7 @@ def check_route(stops, vehicle_type, instance, roads, markets, indexes):
     return {
         "vehicle_type": vehicle_type,
         "stops": stops,
-        "start_minutes": opening,
+        "start_minutes": start,
         "return_minutes": return_time,
         "load_kg": load,
         "distance_km": distance_km,
@@ -120,6 +123,32 @@ def build_plan(instance, roads, markets, indexes):
     return routes
 
 
+def schedule_departures(routes, problem):
+    """Latest whole-minute starts with unchanged return times on static road matrices."""
+    instance, roads, markets, indexes = problem
+    # Solomon and HD matrices have no geographical locations.
+    if not roads.get("locations"):
+        return routes
+
+    scheduled = []
+    for route in routes:
+        best = route
+        low = int(route["start_minutes"]) + 1
+        high = int(route["return_minutes"])
+        # Leaving later cannot make an arrival earlier in this model.
+        while low <= high:
+            mid = (low + high) // 2
+            candidate, _ = check_route(route["stops"], route["vehicle_type"], *problem,
+                                       start_minutes=mid)
+            if candidate and candidate["return_minutes"] <= route["return_minutes"] + 1e-7:
+                best = candidate
+                low = mid + 1
+            else:
+                high = mid - 1
+        scheduled.append({**route, **best})
+    return scheduled
+
+
 def validate_plan(routes, instance, roads, markets, indexes):
     visits = {}
     vehicle_counts = {}
@@ -132,12 +161,15 @@ def validate_plan(routes, instance, roads, markets, indexes):
             errors.append(f"{vehicle_id}: assigned to more than one route")
         used_vehicles.add(vehicle_id)
 
-        if route["start_minutes"] != instance["depot"]["window_minutes"][0]:
-            errors.append(f"{vehicle_id}: unexpected start time for the initial plan")
+        if not roads.get("locations") and route["start_minutes"] != instance["depot"]["window_minutes"][0]:
+            errors.append(f"{vehicle_id}: unexpected benchmark departure")
 
         vehicle_type = route["vehicle_type"]
         vehicle_counts[vehicle_type] = vehicle_counts.get(vehicle_type, 0) + 1
-        _, error = check_route(route["stops"], vehicle_type, instance, roads, markets, indexes)
+        checked, error = check_route(route["stops"], vehicle_type, instance, roads, markets, indexes,
+                                     start_minutes=route["start_minutes"])
+        if checked and abs(checked["return_minutes"] - route["return_minutes"]) > 1e-7:
+            errors.append(f"{vehicle_id}: inconsistent return time")
         if error:
             errors.append(f"{route['vehicle_id']}: {error}")
 
