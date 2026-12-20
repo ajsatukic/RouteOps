@@ -83,7 +83,7 @@
 - Uz pomoć ChatGPT-a analizirala sam 44 plana dostave sa ukupno 789 ruta. Pomjeranjem vremena polaska na 725 ruta ukupno čekanje kod marketa smanjeno je za 99,31%, uz nepromijenjenu kilometražu, troškove, redoslijed posjeta i vrijeme povratka.
 - U narednoj fazi analizirat ću efikasnost generisanja susjednih rješenja, mehanizam tabu memorije i uticaj parametara simuliranog kaljenja na kvalitet i stabilnost rezultata.
 
-## 20.12.2026.
+## 2026-12-20 
 
 - Analizirala sam način generisanja susjednih rješenja kod simuliranog kaljenja i tabu pretrage. Primijetila sam da se dio raspoloživog budžeta evaluacija troši na poteze koji ne mijenjaju trenutno rješenje ili unaprijed krše ograničenja pristupa određenim tipovima vozila.
 - Implementirala sam eksperimentalnu skriptu `compare_neighborhoods.py` za poređenje tri varijante generisanja susjednih rješenja: originalne varijante, varijante sa filtriranjem poteza i varijante koja uz filtriranje koristi 2-opt operator.
