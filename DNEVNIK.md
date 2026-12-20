@@ -133,3 +133,12 @@
 - Uočila sam da se prednost alternativne memorije na većoj instanci smanjuje povećanjem budžeta evaluacija.
 - Na osnovu ukupnih rezultata odlučila sam zadržati postojeću implementaciju tabu memorije zbog njene jednostavnosti, dosljedno boljih prosječnih rezultata na manjoj instanci i izostanka dosljedne prednosti alternativne implementacije na obje instance.
 - Rezultate sam sačuvala u datotekama `data/tabu_budget_runs.csv` i `data/tabu_budget_summary.csv`.
+- Implementirala sam skriptu `analyze_batch_size.py` za analizu uticaja veličine skupa kandidata na kvalitet rješenja i stabilnost tabu pretrage.
+- Testirala sam skupove veličine 5, 10, 20, 25, 50 i 100 kandidata po iteraciji, uz fiksnu dužinu tabu liste od 10 i budžet od 5.000 evaluacija. Eksperimente sam provela na obje Bingo instance koristeći deset različitih seedova, čime je ostvareno ukupno 120 pokretanja.
+- Cilj eksperimenta bio je ispitati odnos između broja kandidata koji se razmatraju u pojedinačnoj iteraciji i ukupnog broja iteracija koje algoritam može izvršiti unutar raspoloživog budžeta evaluacija.
+- Na manjoj instanci najniži prosječni trošak od 542,06 KM ostvaren je sa 20 kandidata, dok je postojeća vrijednost od 25 kandidata ostvarila prosječni trošak od 542,21 KM.
+- Na većoj instanci skup od 25 kandidata ostvario je najniži prosječni trošak od 15.513,93 KM i najmanju standardnu devijaciju od 333,34 KM.
+- Uočila sam da premali skup kandidata može ograničiti izbor kvalitetnih susjednih rješenja, dok preveliki skup kandidata smanjuje broj raspoloživih iteracija pri fiksnom budžetu evaluacija.
+- Na osnovu eksperimentalnih rezultata odlučila sam zadržati postojeću veličinu skupa od 25 kandidata po iteraciji.
+- Rezultate sam sačuvala u datotekama `data/batch_size_runs.csv` i `data/batch_size_summary.csv`.
+- Ovim eksperimentom završila sam fazu podešavanja parametara algoritama na Bingo instancama. U narednoj fazi planiram provesti završnu evaluaciju odabranih konfiguracija na nezavisnim benchmark instancama i pripremiti statistički i grafički prikaz rezultata.
