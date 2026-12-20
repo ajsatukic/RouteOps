@@ -31,7 +31,51 @@ def load_start(name, instance):
     return vehicle_types, stops
 
 
-def make_neighbor(stops, rng):
+def make_neighbor(plan, rng, vehicle_types=None, markets=None, *, reverse=False):
+    """Filter incompatible and unchanged moves. Keep two-argument calls compatible."""
+    if vehicle_types is None and markets is None:
+        return original_neighbor(plan, rng)
+    occupied = [target for target, route in enumerate(plan) if route]
+    if not occupied:
+        return [row[:] for row in plan]
+    # Limit retries when no move is available.
+    for _ in range(30):
+        source = rng.choice(occupied)
+        origin = rng.randrange(len(plan[source]))
+        first = plan[source][origin]
+        move = rng.random()
+        if reverse and move < .2:
+            if len(plan[source]) < 3:
+                continue
+            left, right = sorted(rng.sample(range(len(plan[source])), 2))
+            neighbor = [row[:] for row in plan]
+            neighbor[source][left:right+1] = reversed(neighbor[source][left:right+1])
+        elif move < (.6 if reverse else .5):
+            destination = rng.randrange(len(plan))
+            if vehicle_types[destination] not in markets[first]["allowed_types"]:
+                continue
+            target = rng.randrange(len(plan[destination]) + (source != destination))
+            if source == destination and origin == target:
+                continue
+            neighbor = [row[:] for row in plan]
+            neighbor[destination].insert(target, neighbor[source].pop(origin))
+        else:
+            destination = rng.choice(occupied)
+            target = rng.randrange(len(plan[destination]))
+            second = plan[destination][target]
+            if (
+                first == second
+                or vehicle_types[destination] not in markets[first]["allowed_types"]
+                or vehicle_types[source] not in markets[second]["allowed_types"]
+            ):
+                continue
+            neighbor = [row[:] for row in plan]
+            neighbor[source][origin], neighbor[destination][target] = second, first
+        return neighbor
+    return [row[:] for row in plan]
+
+
+def original_neighbor(stops, rng):
     neighbor = [route[:] for route in stops]
     occupied = [index for index, route in enumerate(neighbor) if route]
     source = rng.choice(occupied)
@@ -96,7 +140,7 @@ def anneal(start, vehicle_types, problem, seed, budget):
     cooling = 0.001 ** (1 / budget)
 
     for _ in range(budget):
-        neighbor = make_neighbor(current, rng)
+        neighbor = make_neighbor(current, rng, vehicle_types, markets)
         routes = evaluate(neighbor, vehicle_types, problem)
 
         if routes is not None:

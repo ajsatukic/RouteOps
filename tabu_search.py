@@ -33,7 +33,7 @@ def tabu_search(start, vehicle_types, problem, seed, budget):
         plans_to_try = min(batch_size, budget - evaluated)
 
         for _ in range(plans_to_try):
-            neighbor = make_neighbor(current, rng)
+            neighbor = make_neighbor(current, rng, vehicle_types, markets)
             routes = evaluate(neighbor, vehicle_types, problem)
             evaluated += 1
 

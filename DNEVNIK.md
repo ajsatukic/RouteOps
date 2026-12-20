@@ -82,3 +82,54 @@
 - Ovakav pristup odabrala sam jer vrijeme vožnje u modelu ne zavisi od doba dana. Zadržala sam originalnu funkciju cilja jer prema specifikaciji projekta vrijeme čekanja ne ulazi u ukupni trošak.
 - Uz pomoć ChatGPT-a analizirala sam 44 plana dostave sa ukupno 789 ruta. Pomjeranjem vremena polaska na 725 ruta ukupno čekanje kod marketa smanjeno je za 99,31%, uz nepromijenjenu kilometražu, troškove, redoslijed posjeta i vrijeme povratka.
 - U narednoj fazi analizirat ću efikasnost generisanja susjednih rješenja, mehanizam tabu memorije i uticaj parametara simuliranog kaljenja na kvalitet i stabilnost rezultata.
+
+## 20.12.2026.
+
+- Analizirala sam način generisanja susjednih rješenja kod simuliranog kaljenja i tabu pretrage. Primijetila sam da se dio raspoloživog budžeta evaluacija troši na poteze koji ne mijenjaju trenutno rješenje ili unaprijed krše ograničenja pristupa određenim tipovima vozila.
+- Implementirala sam eksperimentalnu skriptu `compare_neighborhoods.py` za poređenje tri varijante generisanja susjednih rješenja: originalne varijante, varijante sa filtriranjem poteza i varijante koja uz filtriranje koristi 2-opt operator.
+- Provela sam ukupno 120 eksperimentalnih pokretanja na instancama sa 20 i 100 marketa, koristeći oba algoritma, deset različitih seedova i budžet od 5.000 evaluacija po pokretanju. Rezultate sam sačuvala u datoteci `data/neighborhood_comparison.csv`.
+- Eksperimentalni rezultati pokazali su da filtriranje na velikoj instanci smanjuje prosječni trošak simuliranog kaljenja za 6,27%, a tabu pretrage za 6,59%. Istovremeno je povećan broj izmijenjenih dopustivih rješenja unutar istog budžeta evaluacija.
+- Na manjoj instanci najbolje prosječne rezultate ostvarila je kombinacija filtriranja i 2-opt operatora. Međutim, budući da ista kombinacija na većoj instanci nije ostvarila dodatno poboljšanje u odnosu na samo filtriranje, odlučila sam zadržati 2-opt kao eksperimentalnu varijantu.
+- Integrisala sam filtrirano generisanje susjednih rješenja u oba algoritma, uz očuvanje njihove osnovne logike, funkcije cilja i prethodno implementirane optimizacije vremena polaska vozila.
+- Implementirala sam skriptu `analyze_budgets.py` za analizu uticaja budžeta evaluacija na kvalitet rješenja, stabilnost i vrijeme izvršavanja algoritama.
+- Eksperimente sam provela na obje Bingo instance koristeći budžete od 1.000, 2.500, 5.000, 10.000 i 20.000 evaluacija. Za svaku kombinaciju algoritma, instance i budžeta koristila sam deset različitih seedova, čime je ostvareno ukupno 200 pokretanja.
+- Za svaku kombinaciju izračunala sam minimalni, maksimalni i prosječni trošak, standardnu devijaciju troška, prosječno vrijeme izvršavanja i prosječan broj korištenih vozila. Pojedinačne i zbirne rezultate sačuvala sam u datotekama `data/budget_runs.csv` i `data/budget_summary.csv`.
+- Na manjoj instanci primijetila sam da oba algoritma pri većim budžetima ostvaruju približno jednake prosječne troškove, dok je na većoj instanci simulirano kaljenje ostvarilo niži prosječni trošak pri svim testiranim budžetima.
+- Povećanjem budžeta sa 1.000 na 20.000 evaluacija na velikoj instanci prosječni trošak simuliranog kaljenja smanjen je za približno 25,39%, a tabu pretrage za 22,24%. Istovremeno je smanjen i prosječan broj korištenih vozila.
+- Analizom standardne devijacije utvrdila sam da je na velikoj instanci tabu pretraga ostvarila stabilnije rezultate pri manjim budžetima, dok je simulirano kaljenje pokazalo veću stabilnost pri 10.000 i 20.000 evaluacija.
+- Vrijeme izvršavanja raslo je približno linearno s povećanjem budžeta evaluacija. Sva generisana završna rješenja prošla su provjeru dopustivosti.
+- Analizirala sam uticaj početne temperature na kvalitet rješenja i stabilnost simuliranog kaljenja. Implementirala sam skriptu `analyze_temperature.py` kojom sam testirala početne temperature određene kao 0,25%, 0,5%, 1%, 2%, 5% i 10% troška početnog rješenja.
+- Eksperimente sam provela na obje Bingo instance, koristeći deset različitih seedova i budžet od 5.000 evaluacija, što je rezultiralo sa 120 eksperimentalnih pokretanja.
+- Najniži prosječni trošak na manjoj instanci ostvarila je temperatura od 0,5%, dok je na većoj instanci najbolji prosječni rezultat ostvarila temperatura od 1%.
+- Budući da je temperatura od 1% pri 5.000 evaluacija ostvarila bolje prosječne rezultate od postojeće temperature od 2% na obje instance, dodatno sam ispitala njihovo ponašanje pri budžetima od 10.000 i 20.000 evaluacija.
+- Dodatnim eksperimentom obuhvatila sam 80 pokretanja. Rezultati su pokazali da prednost pojedine temperature zavisi od veličine instance i raspoloživog budžeta evaluacija.
+- Odlučila sam zadržati postojeću početnu temperaturu od 2% troška početnog rješenja jer alternativna vrijednost nije pokazala dosljednu prednost u svim analiziranim uslovima.
+- Implementirala sam skriptu `analyze_tabu_length.py` za analizu uticaja dužine tabu liste na kvalitet rješenja, stabilnost algoritma i učestalost ponovnog posjećivanja prethodnih rješenja.
+- Testirala sam dužine tabu liste 3, 5, 10, 15, 20, 30 i 50, uz fiksnu veličinu skupa kandidata od 25 i budžet od 5.000 evaluacija. Eksperimente sam provela na obje Bingo instance koristeći deset različitih seedova, čime je ostvareno ukupno 140 pokretanja.
+- Pored troška, standardne devijacije i vremena izvršavanja, pratila sam broj kandidata odbijenih zbog tabu ograničenja i broj ponovnih posjeta prethodno prihvaćenim rješenjima.
+- Na manjoj instanci najbolji prosječni trošak od 542,21 KM ostvarila je postojeća dužina tabu liste od 10. Primijetila sam da povećanje dužine liste uglavnom smanjuje broj ponovnih posjeta, ali ne garantuje poboljšanje kvaliteta rješenja.
+- Na većoj instanci sve testirane dužine tabu liste ostvarile su identičan prosječni trošak od 15.513,93 KM. Prosječno je odbijeno svega 1,6 kandidata zbog tabu ograničenja, dok ponovne posjete nisu zabilježene.
+- Analizom implementacije uočila sam da pamćenje kompletnih rješenja može ograničiti djelotvornost tabu memorije na većim instancama zbog velikog broja mogućih rasporeda marketa i vozila.
+- Zadržala sam postojeću dužinu tabu liste od 10, a rezultate eksperimenata sačuvala sam u datotekama `data/tabu_length_runs.csv` i `data/tabu_length_summary.csv`.
+- U narednoj fazi planiram eksperimentalno uporediti postojeći način pamćenja kompletnih rješenja sa tabu memorijom zasnovanom na atributima izvršenih poteza.
+- Implementirala sam skriptu \`compare_tabu_memory.py\` za eksperimentalno poređenje različitih načina upravljanja tabu memorijom.
+- Analizirala sam tri varijante pretrage: postojeću implementaciju koja pamti kompletna rješenja, alternativnu implementaciju koja pamti uklonjene usmjerene veze između lokacija i kontrolnu varijantu bez tabu memorije.
+- Kod alternativne implementacije privremeno sam zabranila ponovno uvođenje uklonjenih veza, uz zadržavanje aspiracijskog kriterija koji omogućava prihvatanje tabu kandidata ukoliko poboljšava najbolje pronađeno rješenje.
+- Provela sam ukupno 60 eksperimentalnih pokretanja na obje Bingo instance, koristeći deset različitih seedova, budžet od 5.000 evaluacija i skup od 25 kandidata po iteraciji.
+- Na manjoj instanci najniži prosječni trošak ostvarila je kontrolna varijanta bez tabu memorije, dok je na većoj instanci najbolji prosječni rezultat ostvarila postojeća implementacija.
+- Primijetila sam da alternativna tabu memorija uspješno sprečava ponovno posjećivanje prethodnih rješenja, ali pri dužini memorije od 10 odbija veliki broj kandidata, što može ograničiti mogućnost pronalaska kvalitetnijih rješenja.
+- Rezultate sam sačuvala u datotekama \`data/tabu_memory_runs.csv\` i \`data/tabu_memory_summary.csv\`.
+- Implementirala sam skriptu `analyze_move_tenure.py` za dodatnu analizu uticaja trajanja tabu zabrane kod memorije zasnovane na atributima poteza.
+- Testirala sam trajanja zabrane od 1, 2, 3, 5, 7 i 10 prihvaćenih poteza, uz fiksni budžet od 5.000 evaluacija i skup od 25 kandidata po iteraciji. Eksperimente sam provela na obje Bingo instance koristeći deset različitih seedova, čime je ostvareno ukupno 120 pokretanja.
+- Na manjoj instanci najbolji prosječni trošak od 542,15 KM ostvaren je pri trajanju zabrane od 3 poteza, dok je na većoj instanci najbolji rezultat od 15.272,15 KM ostvaren pri trajanju zabrane od 5 poteza.
+- U odnosu na postojeću implementaciju tabu pretrage, memorija poteza sa trajanjem zabrane od 5 poteza ostvarila je na većoj instanci prosječnu uštedu od 241,78 KM, odnosno približno 1,56%. Međutim, istovremeno je zabilježena veća standardna devijacija troška i lošiji prosječni rezultat na manjoj instanci.
+- Rezultati su pokazali da povećanje trajanja tabu zabrane može dovesti do pretjeranog ograničavanja prostora pretrage i odbijanja potencijalno korisnih kandidata.
+- Rezultate sam sačuvala u datotekama `data/move_tenure_runs.csv` i `data/move_tenure_summary.csv`.
+- Prije donošenja konačne odluke o načinu upravljanja tabu memorijom planiram provjeriti ponašanje odabranih varijanti pri većim budžetima evaluacija.
+- Implementirala sam skriptu `compare_tabu_budgets.py` za završno poređenje postojeće tabu memorije dužine 10 i alternativne memorije zasnovane na uklonjenim vezama sa trajanjem zabrane od 5 prihvaćenih poteza.
+- Eksperimente sam provela na obje Bingo instance koristeći budžete od 10.000 i 20.000 evaluacija i deset različitih seedova, čime je ostvareno dodatnih 80 pokretanja.
+- Na manjoj instanci postojeća implementacija ostvarila je niži prosječni trošak pri oba budžeta i bolje rezultate u 17 od 20 pojedinačnih poređenja.
+- Na većoj instanci alternativna memorija ostvarila je prosječnu uštedu od 110,26 KM pri 10.000 evaluacija i 82,78 KM pri 20.000 evaluacija. Međutim, obje varijante ostvarile su jednak broj pojedinačnih pobjeda pri svakom od analiziranih budžeta.
+- Uočila sam da se prednost alternativne memorije na većoj instanci smanjuje povećanjem budžeta evaluacija.
+- Na osnovu ukupnih rezultata odlučila sam zadržati postojeću implementaciju tabu memorije zbog njene jednostavnosti, dosljedno boljih prosječnih rezultata na manjoj instanci i izostanka dosljedne prednosti alternativne implementacije na obje instance.
+- Rezultate sam sačuvala u datotekama `data/tabu_budget_runs.csv` i `data/tabu_budget_summary.csv`.
