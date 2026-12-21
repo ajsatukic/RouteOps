@@ -1,0 +1,9 @@
+instance,algorithm,variant,mean_bam,sd_bam,mean_feasible,mean_seconds
+small,anneal,baseline,545.71832,6.33246,3813.2,0.08509
+small,anneal,guided,543.46122,5.56692,3132.9,0.08678
+small,tabu_search,baseline,542.20945,2.76288,3835.5,0.08494
+small,tabu_search,guided,540.54325,3.36148,3138.2,0.08699
+large,anneal,baseline,14969.35435,424.864,1253.2,0.26922
+large,anneal,guided,13546.82761,303.2982,1534.3,0.35289
+large,tabu_search,baseline,15513.93464,333.34239,1173.4,0.30783
+large,tabu_search,guided,14999.43963,352.77707,1207.5,0.33561

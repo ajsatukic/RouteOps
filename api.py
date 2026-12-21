@@ -12,13 +12,13 @@ from fastapi import Body, FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from build_instances import make_market
+from preparation.build_instances import make_market
 from custom_instance import CustomRequest, Point
-from prepare_benchmarks import BENCHMARKS, load_benchmark, make_start
-from run_benchmark_experiments import objective, start_with_available_vehicles
-from initial_routes import read_data
-from simulated_annealing import anneal, load_problem, load_start
-from tabu_search import tabu_search
+from preparation.prepare_benchmarks import BENCHMARKS, load_benchmark, make_start
+from experiments.run_benchmark_experiments import objective, start_with_available_vehicles
+from algorithms.initial_routes import read_data
+from algorithms.simulated_annealing import optimized_anneal as anneal, load_problem, load_start
+from algorithms.tabu_search import optimized_tabu_search as tabu_search
 
 
 app = FastAPI(title="RouteOps")

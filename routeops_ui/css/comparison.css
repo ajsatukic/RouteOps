@@ -1,0 +1,171 @@
+/* Comparison panel */
+#comparison {
+    padding: 16px 18px;
+    background: #fffdf9;
+    color: #222e2d;
+    border: 1px solid #222e2d18;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px #222e2d0a;
+    font-variant-numeric: tabular-nums;
+}
+
+#comparison .compare-head,
+#comparison .card-head,
+#comparison .card-foot,
+#comparison .details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#comparison .compare-head { margin-bottom: 14px; }
+#comparison h2 { font-size: 16px; }
+#comparison #comparison-settings {
+    margin: 3px 0 0;
+    color: #536660;
+    font-size: 13px;
+}
+
+#comparison #plan-gap {
+    margin-left: auto;
+    background: #eaf0ec;
+    color: #254239;
+    border-radius: 9px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+#comparison #close-plans {
+    min-height: 34px;
+    width: 34px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #3d5550;
+    font-size: 23px;
+    line-height: 1;
+}
+#comparison #close-plans:hover { background: #f5f2ea; color: #942f20; }
+
+/* Plan cards */
+#comparison .plan-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+#comparison article {
+    display: flex;
+    flex-direction: column;
+    padding: 14px 17px 12px;
+    border: 1px solid #dbe2dc;
+    border-radius: 13px;
+    background: #fff;
+    transition: border-color .18s, box-shadow .18s;
+}
+
+#comparison article:has(button[aria-pressed="true"]) {
+    border-color: #e77356;
+    background: linear-gradient(115deg, #fff4eb, #fff 82%);
+    box-shadow: inset 3px 0 #e45d43, 0 3px 10px #b44e2710;
+}
+
+#comparison .card-head { min-height: 26px; }
+#comparison h3 { margin: 0; font-size: 16px; letter-spacing: -.02em; }
+#comparison .best:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: #dfefe5;
+    color: #20533e;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+/* Trophy */
+#comparison .best::before {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2320533e' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h12v5a6 6 0 0 1-12 0zM6 5H2q0 7 6 7M18 5h4q0 7-6 7M12 14v5M8 21h8M10 19h4'/%3E%3C/svg%3E");
+}
+
+#comparison .metric { margin: 9px 0 2px; color: #536660; font-size: 13px; }
+#comparison strong {
+    font-size: clamp(24px, 2vw, 30px);
+    line-height: 1.18;
+    letter-spacing: -.035em;
+}
+
+#comparison .details {
+    justify-content: flex-start;
+    gap: 8px 19px;
+    margin: 8px 0 11px;
+    color: #3d5550;
+    font-size: 13px;
+    font-weight: 550;
+}
+
+#comparison .details span:not(:empty),
+#comparison .card-foot button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+/* Local icons inherit the text color */
+#comparison .details span:not(:empty)::before,
+#comparison .card-foot button::before {
+    content: "";
+    width: 17px;
+    height: 17px;
+    background: currentColor;
+    mask: url("../icons/map.svg") center / contain no-repeat;
+}
+
+#comparison .details .vehicles:not(:empty)::before {
+    mask-image: url("../icons/truck.svg");
+}
+
+/* Map controls */
+#comparison .card-foot {
+    margin-top: auto;
+    border-top: 1px solid #222e2d18;
+    padding-top: 9px;
+}
+#comparison .check { color: #246349; font-size: 13px; font-weight: 650; }
+#comparison .invalid { color: #a32a16; }
+
+#comparison .card-foot button {
+    min-height: 36px;
+    padding: 7px 13px;
+    border: 1px solid #cdd9d2;
+    border-radius: 9px;
+    background: #fff;
+    color: #263e39;
+    font-size: 13px;
+    font-weight: 650;
+    transition: background-color .18s, box-shadow .18s;
+}
+
+#comparison .card-foot button[aria-pressed="true"] {
+    color: #fffdf9;
+    background: #263e39;
+    border-color: #263e39;
+}
+#comparison .card-foot button:hover { box-shadow: 0 3px 9px #222e2d20; }
+#comparison .card-foot button[aria-pressed="false"]:hover { background: #edf3ef; }
+#comparison button:focus-visible { outline: 2px solid #b7432c; outline-offset: 3px; }
+
+@media (max-width: 960px) {
+    #comparison { padding: 12px; }
+    #comparison .plan-grid { grid-template-columns: 1fr; }
+    #comparison .compare-head > div { flex: 1; }
+    #comparison #plan-gap { order: 3; width: 100%; }
+}

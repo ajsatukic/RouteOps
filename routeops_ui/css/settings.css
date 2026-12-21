@@ -1,0 +1,139 @@
+/* Route settings */
+#solve-form {
+    display: grid;
+    grid-template-columns: minmax(165px, 1.6fr) minmax(165px, 1.5fr) minmax(84px, .65fr) minmax(116px, .85fr) auto auto;
+    gap: 16px;
+    align-items: end;
+    padding: 20px;
+    border: 1px solid #222e2d15;
+    border-radius: 16px;
+    background: #fffdf9;
+    box-shadow: 0 6px 20px #222e2d0d;
+}
+
+#solve-form > label {
+    position: relative;
+    min-width: 0;
+    padding-top: 1px;
+    text-indent: 23px;
+    font-size: 13px;
+    line-height: 18px;
+    color: #3d5550;
+    background: var(--icon) no-repeat left 1px / 17px;
+    gap: 8px;
+}
+
+#solve-form > label:nth-child(1) { --icon: url("../icons/map.svg"); }
+#solve-form > label:nth-child(2) { --icon: url("../icons/network.svg"); }
+#solve-form > label:nth-child(3) { --icon: url("../icons/hash.svg"); }
+#solve-form > label:nth-child(4) { --icon: url("../icons/bars.svg"); }
+
+#solve-form > label > input,
+#solve-form > label > select {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    padding: 0 11px;
+    text-indent: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #222e2d;
+    background-color: white;
+    border: 1px solid #cfd8d3;
+    border-radius: 9px;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+#solve-form #instance { min-width: 0; }
+#solve-form > label > select {
+    appearance: none;
+    cursor: pointer;
+    padding-right: 30px;
+    background: white url("../icons/down.svg") no-repeat right 10px center / 16px;
+}
+
+#solve-form > label > :is(input, select):hover { border-color: #71877a; }
+#solve-form > label > :is(input, select):focus {
+    outline: 2px solid #3d5550;
+    outline-offset: 1px;
+    box-shadow: 0 0 0 5px #71877a24;
+}
+
+/* Action buttons */
+#solve-form > button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: transform .18s, box-shadow .18s;
+}
+
+#solve-form #submit { background: #ed704e; color: #192522; }
+#solve-form #compare { background: #263e39; color: #fffdf9; }
+#solve-form > button::before {
+    content: "";
+    width: 19px;
+    height: 19px;
+    background: center / contain no-repeat;
+}
+#solve-form #submit::before { background-image: url("../icons/route.svg"); }
+#solve-form #compare::before { background-image: url("../icons/compare.svg"); }
+#solve-form > button:enabled:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px #19252222;
+}
+#solve-form > button:active { transform: none; }
+#solve-form > #custom-editor { grid-column: 1 / -1; }
+
+/* Parameter hints */
+#solve-form > label:nth-child(3) {
+    --hint: "Seed je početna vrijednost za slučajne izbore algoritma. Isti seed pomaže da ponoviš rezultat uz iste postavke.";
+}
+#solve-form > label:nth-child(4) {
+    --hint: "Broj prijedloga plana koje algoritam ocjenjuje. Veći broj može produžiti računanje.";
+}
+#solve-form > label:is(:hover, :focus-within)::after {
+    content: var(--hint, none);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(218px, 70vw);
+    padding: 10px 13px;
+    background: #222e2d;
+    color: #fffdf9;
+    border-radius: 9px;
+    text-indent: 0;
+    font-size: 13px;
+    font-weight: 400;
+    z-index: 4;
+}
+
+@media (max-width: 1320px) {
+    #solve-form { grid-template-columns: 1.5fr 1.5fr .8fr 1fr; }
+    #solve-form > button { grid-column: span 2; }
+}
+@media (max-width: 970px) {
+    #solve-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #solve-form > button { grid-column: span 1; }
+}
+@media (max-width: 550px) {
+    #solve-form { grid-template-columns: minmax(0, 1fr); padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #solve-form > button:enabled:hover { transform: none; }
+}
+@media (min-width: 551px) and (max-width: 1320px) {
+    #solve-form > label:nth-child(4)::after {
+        left: auto;
+        right: 0;
+        transform: none;
+    }
+}

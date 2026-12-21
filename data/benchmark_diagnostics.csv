@@ -1,0 +1,7 @@
+instance,operator,new_neighbors,feasible,improving,equal,worse,start_vehicles,start_objective,best_vehicles,best_objective
+r101.txt,relocate,12222,618,21,4,593,22,1983.3075,22,1956.88207
+r101.txt,swap,4872,66,9,0,57,22,1983.3075,22,1957.78981
+r101.txt,two_opt_star,6156,431,41,232,158,22,1983.3075,22,1956.21244
+C101.100A.txt,relocate,10811,114,4,0,110,11,9183.2358,11,9177.7726
+C101.100A.txt,swap,4861,5,0,0,5,11,9183.2358,11,9183.2358
+C101.100A.txt,two_opt_star,5346,113,2,45,66,11,9183.2358,11,9170.0481

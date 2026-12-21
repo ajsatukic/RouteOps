@@ -1,0 +1,770 @@
+{
+  "small": {
+    "points": [
+      {
+        "id": "depot",
+        "name": "LDC Bingo Sarajevo",
+        "longitude": 18.308334,
+        "latitude": 43.879855
+      },
+      {
+        "id": "bingo_001",
+        "name": "TC Hadžići",
+        "longitude": 18.212374,
+        "latitude": 43.831424
+      },
+      {
+        "id": "bingo_002",
+        "name": "Hipermarket Grand Ilidža",
+        "longitude": 18.311644,
+        "latitude": 43.829145
+      },
+      {
+        "id": "bingo_003",
+        "name": "Supermarket Hrasnica",
+        "longitude": 18.309611864699455,
+        "latitude": 43.800052323188275
+      },
+      {
+        "id": "bingo_004",
+        "name": "Minimarket Dobrinja",
+        "longitude": 18.352710649700708,
+        "latitude": 43.82634669985086
+      },
+      {
+        "id": "bingo_005",
+        "name": "Minimarket Markale",
+        "longitude": 18.424511620825857,
+        "latitude": 43.85980723111993
+      },
+      {
+        "id": "bingo_006",
+        "name": "Hipermarket Otoka",
+        "longitude": 18.36585867405175,
+        "latitude": 43.84994308226787
+      },
+      {
+        "id": "bingo_007",
+        "name": "Hipermarket Ilijaš",
+        "longitude": 18.265455002624233,
+        "latitude": 43.962651506620674
+      },
+      {
+        "id": "bingo_008",
+        "name": "Maximarket Sarajevo, Alipašino",
+        "longitude": 18.34853628435741,
+        "latitude": 43.8438732545777
+      },
+      {
+        "id": "bingo_009",
+        "name": "Maximarket Ciglane",
+        "longitude": 18.40974025235264,
+        "latitude": 43.865503821041585
+      },
+      {
+        "id": "bingo_010",
+        "name": "Supermarket Grbavica",
+        "longitude": 18.39165336077372,
+        "latitude": 43.84974216020453
+      },
+      {
+        "id": "bingo_011",
+        "name": "Minimarket Centar Kranjčevićeva",
+        "longitude": 18.403938501800233,
+        "latitude": 43.85836524644128
+      },
+      {
+        "id": "bingo_012",
+        "name": "Minimarket Buća Potok",
+        "longitude": 18.36594303643125,
+        "latitude": 43.85533612139113
+      },
+      {
+        "id": "bingo_013",
+        "name": "Minimarket Hrasno",
+        "longitude": 18.3851653947357,
+        "latitude": 43.85037811043592
+      },
+      {
+        "id": "bingo_014",
+        "name": "Minimarket Boljakov Potok",
+        "longitude": 18.345244398120496,
+        "latitude": 43.852936824240395
+      },
+      {
+        "id": "bingo_015",
+        "name": "Minimarket Stup 2",
+        "longitude": 18.33290787663464,
+        "latitude": 43.84248465758971
+      },
+      {
+        "id": "bingo_016",
+        "name": "Hipermarket Kolodvorska",
+        "longitude": 18.38932942487582,
+        "latitude": 43.856790977772455
+      },
+      {
+        "id": "bingo_017",
+        "name": "Supermarket Tuzlanska Sarajevo",
+        "longitude": 18.364961435339865,
+        "latitude": 43.855516816610745
+      },
+      {
+        "id": "bingo_018",
+        "name": "Hipermarket Bare",
+        "longitude": 18.402985412233406,
+        "latitude": 43.87850772706548
+      },
+      {
+        "id": "bingo_019",
+        "name": "Hipermarket Vogošća",
+        "longitude": 18.360309525746597,
+        "latitude": 43.89689770627765
+      },
+      {
+        "id": "bingo_020",
+        "name": "Hipermarket BCC Sarajevo",
+        "longitude": 18.35392277078567,
+        "latitude": 43.850227963387475
+      }
+    ],
+    "vehicles": {
+      "van": {
+        "count": 5,
+        "capacity_kg": 1300,
+        "fixed_cost_bam": 40,
+        "cost_per_km_bam": 1.2
+      },
+      "truck": {
+        "count": 6,
+        "capacity_kg": 6500,
+        "fixed_cost_bam": 70,
+        "cost_per_km_bam": 1.7
+      }
+    }
+  },
+  "large": {
+    "points": [
+      {
+        "id": "depot",
+        "name": "LDC Bingo Sarajevo",
+        "longitude": 18.308334,
+        "latitude": 43.879855
+      },
+      {
+        "id": "bingo_001",
+        "name": "TC Hadžići",
+        "longitude": 18.212374,
+        "latitude": 43.831424
+      },
+      {
+        "id": "bingo_002",
+        "name": "Hipermarket Grand Ilidža",
+        "longitude": 18.311644,
+        "latitude": 43.829145
+      },
+      {
+        "id": "bingo_003",
+        "name": "Supermarket Hrasnica",
+        "longitude": 18.309611864699455,
+        "latitude": 43.800052323188275
+      },
+      {
+        "id": "bingo_004",
+        "name": "Minimarket Dobrinja",
+        "longitude": 18.352710649700708,
+        "latitude": 43.82634669985086
+      },
+      {
+        "id": "bingo_005",
+        "name": "Minimarket Markale",
+        "longitude": 18.424511620825857,
+        "latitude": 43.85980723111993
+      },
+      {
+        "id": "bingo_006",
+        "name": "Hipermarket Otoka",
+        "longitude": 18.36585867405175,
+        "latitude": 43.84994308226787
+      },
+      {
+        "id": "bingo_007",
+        "name": "Hipermarket Ilijaš",
+        "longitude": 18.265455002624233,
+        "latitude": 43.962651506620674
+      },
+      {
+        "id": "bingo_008",
+        "name": "Maximarket Sarajevo, Alipašino",
+        "longitude": 18.34853628435741,
+        "latitude": 43.8438732545777
+      },
+      {
+        "id": "bingo_009",
+        "name": "Maximarket Ciglane",
+        "longitude": 18.40974025235264,
+        "latitude": 43.865503821041585
+      },
+      {
+        "id": "bingo_010",
+        "name": "Supermarket Grbavica",
+        "longitude": 18.39165336077372,
+        "latitude": 43.84974216020453
+      },
+      {
+        "id": "bingo_011",
+        "name": "Minimarket Centar Kranjčevićeva",
+        "longitude": 18.403938501800233,
+        "latitude": 43.85836524644128
+      },
+      {
+        "id": "bingo_012",
+        "name": "Minimarket Buća Potok",
+        "longitude": 18.36594303643125,
+        "latitude": 43.85533612139113
+      },
+      {
+        "id": "bingo_013",
+        "name": "Minimarket Hrasno",
+        "longitude": 18.3851653947357,
+        "latitude": 43.85037811043592
+      },
+      {
+        "id": "bingo_014",
+        "name": "Minimarket Boljakov Potok",
+        "longitude": 18.345244398120496,
+        "latitude": 43.852936824240395
+      },
+      {
+        "id": "bingo_015",
+        "name": "Minimarket Stup 2",
+        "longitude": 18.33290787663464,
+        "latitude": 43.84248465758971
+      },
+      {
+        "id": "bingo_016",
+        "name": "Hipermarket Kolodvorska",
+        "longitude": 18.38932942487582,
+        "latitude": 43.856790977772455
+      },
+      {
+        "id": "bingo_017",
+        "name": "Supermarket Tuzlanska Sarajevo",
+        "longitude": 18.364961435339865,
+        "latitude": 43.855516816610745
+      },
+      {
+        "id": "bingo_018",
+        "name": "Hipermarket Bare",
+        "longitude": 18.402985412233406,
+        "latitude": 43.87850772706548
+      },
+      {
+        "id": "bingo_019",
+        "name": "Hipermarket Vogošća",
+        "longitude": 18.360309525746597,
+        "latitude": 43.89689770627765
+      },
+      {
+        "id": "bingo_020",
+        "name": "Hipermarket BCC Sarajevo",
+        "longitude": 18.35392277078567,
+        "latitude": 43.850227963387475
+      },
+      {
+        "id": "bingo_021",
+        "name": "Minimarket Novi Grad",
+        "longitude": 18.3440733554607,
+        "latitude": 43.829659360894226
+      },
+      {
+        "id": "bingo_022",
+        "name": "Supermarket Stup",
+        "longitude": 18.32595891853544,
+        "latitude": 43.83966440026338
+      },
+      {
+        "id": "bingo_023",
+        "name": "Minimarket Dobrinja 3",
+        "longitude": 18.34767835674532,
+        "latitude": 43.831468931785814
+      },
+      {
+        "id": "bingo_024",
+        "name": "Minimarket Hrasnica",
+        "longitude": 18.31793324040874,
+        "latitude": 43.79590795552872
+      },
+      {
+        "id": "bingo_025",
+        "name": "Minimarket Kolonija",
+        "longitude": 18.312280564518826,
+        "latitude": 43.815232706274855
+      },
+      {
+        "id": "bingo_026",
+        "name": "Minimarket Čekaluša",
+        "longitude": 18.416987480153374,
+        "latitude": 43.862234249529166
+      },
+      {
+        "id": "bingo_027",
+        "name": "Minimarket Teheranski Trg",
+        "longitude": 18.341633134309415,
+        "latitude": 43.839948923944256
+      },
+      {
+        "id": "bingo_028",
+        "name": "Minimarket Malta",
+        "longitude": 18.37747278421962,
+        "latitude": 43.85361310163161
+      },
+      {
+        "id": "bingo_029",
+        "name": "Hipermarket Lukavica, Istočno Sarajevo",
+        "longitude": 18.361751954435572,
+        "latitude": 43.82384835892689
+      },
+      {
+        "id": "bingo_030",
+        "name": "Hipermarket Merkur Otoka",
+        "longitude": 18.36704068977096,
+        "latitude": 43.85087088763688
+      },
+      {
+        "id": "bingo_031",
+        "name": "Supermarket Alta",
+        "longitude": 18.405580951556896,
+        "latitude": 43.8564014366777
+      },
+      {
+        "id": "bingo_032",
+        "name": "Supermarket Ilidža",
+        "longitude": 18.30765674191189,
+        "latitude": 43.83196057203259
+      },
+      {
+        "id": "bingo_033",
+        "name": "Minimarket Vogošća",
+        "longitude": 18.345915866623685,
+        "latitude": 43.90007367968428
+      },
+      {
+        "id": "bingo_034",
+        "name": "Hipermarket Breza",
+        "longitude": 18.25601607140251,
+        "latitude": 44.0020646396253
+      },
+      {
+        "id": "bingo_035",
+        "name": "Supermarket Visoko",
+        "longitude": 18.162282148567257,
+        "latitude": 44.00021020416387
+      },
+      {
+        "id": "bingo_036",
+        "name": "Hipermarket Kakanj",
+        "longitude": 18.117941896920858,
+        "latitude": 44.12896108356487
+      },
+      {
+        "id": "bingo_037",
+        "name": "TC Visoko",
+        "longitude": 18.169076354054354,
+        "latitude": 43.998553276912645
+      },
+      {
+        "id": "bingo_038",
+        "name": "Hipermarket Kiseljak",
+        "longitude": 18.08148992509677,
+        "latitude": 43.940579584535556
+      },
+      {
+        "id": "bingo_039",
+        "name": "Maximarket Crkvice",
+        "longitude": 17.919854362944015,
+        "latitude": 44.1999048555238
+      },
+      {
+        "id": "bingo_040",
+        "name": "Supermarket Zenica, Travnička",
+        "longitude": 17.898132487525302,
+        "latitude": 44.199080075572674
+      },
+      {
+        "id": "bingo_041",
+        "name": "TC Zenica",
+        "longitude": 17.937758954593424,
+        "latitude": 44.19220008725966
+      },
+      {
+        "id": "bingo_042",
+        "name": "Minimarket Zenica",
+        "longitude": 17.92977550091658,
+        "latitude": 44.19508380871511
+      },
+      {
+        "id": "bingo_043",
+        "name": "TC Džananović",
+        "longitude": 17.912917314936493,
+        "latitude": 44.202670492265824
+      },
+      {
+        "id": "bingo_044",
+        "name": "Minimarket 2 Zenica",
+        "longitude": 17.8973566453734,
+        "latitude": 44.20659313659163
+      },
+      {
+        "id": "bingo_045",
+        "name": "Supermarket Busovača",
+        "longitude": 17.880566479736533,
+        "latitude": 44.10047140790177
+      },
+      {
+        "id": "bingo_046",
+        "name": "TC Travnik",
+        "longitude": 17.64805881469582,
+        "latitude": 44.22566995912364
+      },
+      {
+        "id": "bingo_047",
+        "name": "Supermarket Turbe",
+        "longitude": 17.578017707437414,
+        "latitude": 44.242247627212585
+      },
+      {
+        "id": "bingo_048",
+        "name": "Hipermarket Bugojno",
+        "longitude": 17.43607926401189,
+        "latitude": 44.05499593621473
+      },
+      {
+        "id": "bingo_049",
+        "name": "Hipermarket Prijedor 2",
+        "longitude": 16.705019765703803,
+        "latitude": 44.97403000607199
+      },
+      {
+        "id": "bingo_050",
+        "name": "Hipermarket Donji Vakuf",
+        "longitude": 17.392891323912572,
+        "latitude": 44.14068366216457
+      },
+      {
+        "id": "bingo_051",
+        "name": "Hipermarket Jajce",
+        "longitude": 17.26315794337257,
+        "latitude": 44.34321668254478
+      },
+      {
+        "id": "bingo_052",
+        "name": "Hipermarket Goražde",
+        "longitude": 18.975376594718384,
+        "latitude": 43.65964783309143
+      },
+      {
+        "id": "bingo_053",
+        "name": "Supermarket Goražde",
+        "longitude": 18.976103084410195,
+        "latitude": 43.66467100968426
+      },
+      {
+        "id": "bingo_054",
+        "name": "Supermarket Olovo",
+        "longitude": 18.619275603064658,
+        "latitude": 44.12819297840633
+      },
+      {
+        "id": "bingo_055",
+        "name": "Supermarket Olovo",
+        "longitude": 18.580198754590942,
+        "latitude": 44.12880078293915
+      },
+      {
+        "id": "bingo_056",
+        "name": "Hipermarket Doboj-Jug",
+        "longitude": 18.05712783672971,
+        "latitude": 44.69965531844894
+      },
+      {
+        "id": "bingo_057",
+        "name": "Hipermarket Tešanj",
+        "longitude": 17.999708579172108,
+        "latitude": 44.62445390727729
+      },
+      {
+        "id": "bingo_058",
+        "name": "Hipermarket Zavidovići",
+        "longitude": 18.15372669693442,
+        "latitude": 44.44478652269317
+      },
+      {
+        "id": "bingo_059",
+        "name": "Hipermarket Maglaj",
+        "longitude": 18.091507381514827,
+        "latitude": 44.548066304062004
+      },
+      {
+        "id": "bingo_060",
+        "name": "Minimarket 1 Maglaj",
+        "longitude": 18.09503259605643,
+        "latitude": 44.54628807445534
+      },
+      {
+        "id": "bingo_061",
+        "name": "Minimarket 2 Maglaj",
+        "longitude": 18.10062526164708,
+        "latitude": 44.54736337276514
+      },
+      {
+        "id": "bingo_062",
+        "name": "Minimarket Vozuća",
+        "longitude": 18.35865656809658,
+        "latitude": 44.37987609263603
+      },
+      {
+        "id": "bingo_063",
+        "name": "Supermarket Stupine B-12",
+        "longitude": 18.692846910433428,
+        "latitude": 44.5310947331458
+      },
+      {
+        "id": "bingo_064",
+        "name": "Hipermarket Konjic",
+        "longitude": 17.96223130993103,
+        "latitude": 43.65531897098041
+      },
+      {
+        "id": "bingo_065",
+        "name": "TC Mostar",
+        "longitude": 17.82347287050111,
+        "latitude": 43.365170933519934
+      },
+      {
+        "id": "bingo_066",
+        "name": "Minimarket Mostar",
+        "longitude": 17.804316798277178,
+        "latitude": 43.35047088816613
+      },
+      {
+        "id": "bingo_067",
+        "name": "Hipermarket 2 Mostar",
+        "longitude": 17.83144693921775,
+        "latitude": 43.305790067550774
+      },
+      {
+        "id": "bingo_068",
+        "name": "Hipermarket Centar Mostar",
+        "longitude": 17.804582155527097,
+        "latitude": 43.35293046253167
+      },
+      {
+        "id": "bingo_069",
+        "name": "Minimarket 1 Mostar",
+        "longitude": 17.802562858924144,
+        "latitude": 43.348507183182825
+      },
+      {
+        "id": "bingo_070",
+        "name": "Minimarket 2 Mostar",
+        "longitude": 17.794842235068547,
+        "latitude": 43.3504679354073
+      },
+      {
+        "id": "bingo_071",
+        "name": "Supermarket Mostar",
+        "longitude": 17.812801350375576,
+        "latitude": 43.34290400928171
+      },
+      {
+        "id": "bingo_072",
+        "name": "Supermarket 2 Mostar",
+        "longitude": 17.81335420854125,
+        "latitude": 43.355420773191376
+      },
+      {
+        "id": "bingo_073",
+        "name": "Supermarket Jablanica",
+        "longitude": 17.761799428248754,
+        "latitude": 43.66085450071618
+      },
+      {
+        "id": "bingo_074",
+        "name": "Supermarket Neum",
+        "longitude": 17.622298188824203,
+        "latitude": 42.92520886917378
+      },
+      {
+        "id": "bingo_075",
+        "name": "Hipermarket Trebinje",
+        "longitude": 18.350566935581128,
+        "latitude": 42.70512750506408
+      },
+      {
+        "id": "bingo_076",
+        "name": "Hipermarket 2 Trebinje",
+        "longitude": 18.339321795263547,
+        "latitude": 42.706295472509176
+      },
+      {
+        "id": "bingo_077",
+        "name": "Supermarket 1 Bihać",
+        "longitude": 15.864144318499234,
+        "latitude": 44.815935737154255
+      },
+      {
+        "id": "bingo_078",
+        "name": "Hipermarket 2 Cazin",
+        "longitude": 15.92024025530154,
+        "latitude": 44.96578099690169
+      },
+      {
+        "id": "bingo_079",
+        "name": "Hipermarket Velika Kladuša",
+        "longitude": 15.811625095793088,
+        "latitude": 45.17852827836328
+      },
+      {
+        "id": "bingo_080",
+        "name": "Supermarket Sanski Most",
+        "longitude": 16.67235376876645,
+        "latitude": 44.76284099275793
+      },
+      {
+        "id": "bingo_081",
+        "name": "Tržni centar Prijedor",
+        "longitude": 16.730146178728123,
+        "latitude": 44.97728066902475
+      },
+      {
+        "id": "bingo_082",
+        "name": "Hipermarket Banja Luka",
+        "longitude": 17.209795352775455,
+        "latitude": 44.80910955785754
+      },
+      {
+        "id": "bingo_083",
+        "name": "TC Hipermarket Bijeljina",
+        "longitude": 19.2050431725383,
+        "latitude": 44.76119176469688
+      },
+      {
+        "id": "bingo_084",
+        "name": "TC Brčko",
+        "longitude": 18.80881252025435,
+        "latitude": 44.86406129545326
+      },
+      {
+        "id": "bingo_085",
+        "name": "Supermarket Kozluk",
+        "longitude": 19.113670823800955,
+        "latitude": 44.50011177691159
+      },
+      {
+        "id": "bingo_086",
+        "name": "Hipermarket Luke",
+        "longitude": 18.70775922779627,
+        "latitude": 44.53152818871383
+      },
+      {
+        "id": "bingo_087",
+        "name": "Minimarket Šićki",
+        "longitude": 18.593878576299293,
+        "latitude": 44.52235331010782
+      },
+      {
+        "id": "bingo_088",
+        "name": "Hipermarket Ušće Tuzla",
+        "longitude": 18.706803502385522,
+        "latitude": 44.53065338410683
+      },
+      {
+        "id": "bingo_089",
+        "name": "Hipermarket Bulevar",
+        "longitude": 18.691607559393894,
+        "latitude": 44.53409733138224
+      },
+      {
+        "id": "bingo_090",
+        "name": "Hipermarket Irac Tuzla",
+        "longitude": 18.656610915602368,
+        "latitude": 44.53715168323061
+      },
+      {
+        "id": "bingo_091",
+        "name": "Minimarket Dragodol",
+        "longitude": 18.662714369172125,
+        "latitude": 44.54445586274872
+      },
+      {
+        "id": "bingo_092",
+        "name": "Hipermarket Bingo City Centar",
+        "longitude": 18.651798031284727,
+        "latitude": 44.53231889507531
+      },
+      {
+        "id": "bingo_093",
+        "name": "Hipermarket Pecara",
+        "longitude": 18.698292913535735,
+        "latitude": 44.53646100402259
+      },
+      {
+        "id": "bingo_094",
+        "name": "Hipermarket Kalesija",
+        "longitude": 18.881377393689924,
+        "latitude": 44.43773726506686
+      },
+      {
+        "id": "bingo_095",
+        "name": "Hipermarket Lukavac",
+        "longitude": 18.5265385503335,
+        "latitude": 44.52926573892949
+      },
+      {
+        "id": "bingo_096",
+        "name": "TC SREBRENIK- market",
+        "longitude": 18.498373468958704,
+        "latitude": 44.70138626977877
+      },
+      {
+        "id": "bingo_097",
+        "name": "Hipermarket Živinice",
+        "longitude": 18.642086917495664,
+        "latitude": 44.45649894106883
+      },
+      {
+        "id": "bingo_098",
+        "name": "Hipermarket Kladanj",
+        "longitude": 18.695758625760256,
+        "latitude": 44.22701944011438
+      },
+      {
+        "id": "bingo_099",
+        "name": "Supermarket Lukavac",
+        "longitude": 18.537259347797953,
+        "latitude": 44.53025456313465
+      },
+      {
+        "id": "bingo_100",
+        "name": "Hipermarket Ciljuge",
+        "longitude": 18.678956981595007,
+        "latitude": 44.437606418618635
+      }
+    ],
+    "vehicles": {
+      "van": {
+        "count": 14,
+        "capacity_kg": 1300,
+        "fixed_cost_bam": 40,
+        "cost_per_km_bam": 1.2
+      },
+      "truck": {
+        "count": 22,
+        "capacity_kg": 6500,
+        "fixed_cost_bam": 70,
+        "cost_per_km_bam": 1.7
+      }
+    }
+  }
+}
