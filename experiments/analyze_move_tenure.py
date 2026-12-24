@@ -1,7 +1,7 @@
 from statistics import mean, stdev
 from time import perf_counter
 
-import compare_tabu_memory as experiment
+import experiments.compare_tabu_memory as experiment
 
 TENURES = (1, 2, 3, 5, 7, 10)
 

@@ -2,8 +2,8 @@ import argparse
 from concurrent.futures import ProcessPoolExecutor
 from statistics import mean, stdev
 
-import compare_route_elimination as exp
-from compare_guided_moves import save
+import experiments.compare_route_elimination as exp
+from experiments.compare_guided_moves import save
 
 RESERVES = (0, 100, 250, 500, 750, 1000)
 

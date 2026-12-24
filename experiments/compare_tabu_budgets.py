@@ -1,6 +1,6 @@
 from statistics import mean, stdev
 from time import perf_counter
-import compare_tabu_memory as exp
+import experiments.compare_tabu_memory as exp
 
 
 def main():

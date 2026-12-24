@@ -1,7 +1,7 @@
 from statistics import mean, stdev
 from time import perf_counter
 
-import compare_tabu_memory as experiment
+import experiments.compare_tabu_memory as experiment
 
 SIZES = (5, 10, 20, 25, 50, 100)
 
